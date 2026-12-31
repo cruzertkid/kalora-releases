@@ -32,20 +32,72 @@
     });
   });
 
-  // Fetch latest APK release metadata from GitHub Releases
-  const downloadButtons = [
-    document.getElementById('nav-download-btn'),
-    document.getElementById('hero-download-btn'),
-    document.getElementById('cta-download-btn'),
-    document.getElementById('mobile-download-btn'),
-  ].filter(Boolean);
+  // Dynamic latest APK release metadata from GitHub Releases (no hardcoded versions)
+  const CACHE_KEY = 'kalora_latest_release_v1';
+  const CACHE_TTL_MS = 5 * 60 * 1000;
+  const API_URL = 'https://api.github.com/repos/cruzertkid/kalora-releases/releases/latest';
 
+  const downloadButtons = Array.from(
+    document.querySelectorAll('[data-download-apk]')
+  );
   const versionEl = document.getElementById('release-version');
   const sizeEl = document.getElementById('release-size');
+  const sizeSepEl = document.getElementById('release-size-sep');
 
-  if (downloadButtons.length === 0) return;
+  if (downloadButtons.length === 0 && !versionEl && !sizeEl) return;
 
-  fetch('https://api.github.com/repos/cruzertkid/kalora-releases/releases/latest', {
+  function applyRelease(info) {
+    if (!info || typeof info !== 'object') return;
+
+    if (info.downloadUrl) {
+      downloadButtons.forEach((btn) => {
+        btn.setAttribute('href', info.downloadUrl);
+      });
+    }
+
+    if (versionEl && info.tagName) {
+      versionEl.textContent = info.tagName;
+    }
+
+    if (sizeEl && typeof info.sizeBytes === 'number' && info.sizeBytes > 0) {
+      const mb = (info.sizeBytes / (1024 * 1024)).toFixed(1).replace('.', ',');
+      sizeEl.textContent = mb + ' MB';
+      sizeEl.hidden = false;
+      if (sizeSepEl) sizeSepEl.hidden = false;
+    }
+  }
+
+  function readCache() {
+    try {
+      const raw = window.sessionStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed.cachedAt !== 'number') return null;
+      if (Date.now() - parsed.cachedAt > CACHE_TTL_MS) return null;
+      return parsed.data || null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function writeCache(data) {
+    try {
+      window.sessionStorage.setItem(
+        CACHE_KEY,
+        JSON.stringify({ cachedAt: Date.now(), data })
+      );
+    } catch (_) {
+      // Ignore storage quota or private mode restrictions.
+    }
+  }
+
+  const cached = readCache();
+  if (cached) {
+    applyRelease(cached);
+    return;
+  }
+
+  fetch(API_URL, {
     headers: { Accept: 'application/vnd.github+json' },
   })
     .then((res) => {
@@ -58,22 +110,16 @@
         assets.find((a) => /arm64.*\.apk$/i.test(a.name || '')) ||
         assets.find((a) => /\.apk$/i.test(a.name || ''));
 
-      if (apk && apk.browser_download_url) {
-        downloadButtons.forEach((btn) => {
-          btn.setAttribute('href', apk.browser_download_url);
-        });
-      }
+      const data = {
+        tagName: release.tag_name || '',
+        downloadUrl: (apk && apk.browser_download_url) || release.html_url || '',
+        sizeBytes: apk && typeof apk.size === 'number' ? apk.size : 0,
+      };
 
-      if (versionEl && release.tag_name) {
-        versionEl.textContent = release.tag_name;
-      }
-
-      if (sizeEl && apk && typeof apk.size === 'number' && apk.size > 0) {
-        const mb = (apk.size / (1024 * 1024)).toFixed(1).replace('.', ',');
-        sizeEl.textContent = mb + ' MB';
-      }
+      writeCache(data);
+      applyRelease(data);
     })
     .catch(() => {
-      // Keep built-in fallback links to the latest GitHub Release.
+      // Keep default /releases/latest links and "terbaru" label gracefully.
     });
 })();

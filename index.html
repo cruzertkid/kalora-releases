@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kalora - Catat Nutrisi, Hidrasi, Puasa &amp; Energi Tubuh</title>
-  <meta name="description" content="Aplikasi Android ringan dan cerah untuk mencatat kalori, makro, mikronutrisi, hidrasi, puasa intermiten, energi tubuh, dan berbagi progres bersama Kalora Circle.">
-  <meta property="og:title" content="Kalora - Catat Nutrisi Harian Lebih Ringan">
-  <meta property="og:description" content="Pindai foto makanan, barcode, atau label nutrisi. Pantau hidrasi, puasa, energi tubuh, dan progres keluarga dalam satu tempat yang rapi.">
+  <title>Kalora - Jaga Pola Makan Tanpa Ribet Timbang Satu-Satu</title>
+  <meta name="description" content="Foto piring makananmu, pindai barcode, atau catat minuman dalam hitungan detik. Kalora membantu kamu memantau kalori, makro, mikronutrisi, hidrasi, puasa, dan energi tubuh dalam satu aplikasi Android yang bersih dan ringan.">
+  <meta property="og:title" content="Kalora - Jaga Pola Makan Tanpa Ribet Timbang Satu-Satu">
+  <meta property="og:description" content="Foto makanan, pindai barcode, dan catat minuman dalam hitungan detik. Gratis coba penuh 30 hari, tanpa kartu kredit, dan tanpa iklan.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cruzertkid.github.io/kalora-releases/">
   <meta property="og:image" content="https://cruzertkid.github.io/kalora-releases/assets/kalora_logo.png">
@@ -30,14 +30,15 @@
       <nav aria-label="Navigasi utama">
         <ul class="nav-links">
           <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#harga">Harga</a></li>
           <li><a href="#cara-pasang">Cara Pasang</a></li>
+          <li><a href="#faq">FAQ</a></li>
           <li><a href="privacy.html">Privasi</a></li>
-          <li><a href="terms.html">Ketentuan</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a id="nav-download-btn" class="btn btn-primary btn-sm" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+        <a id="nav-download-btn" class="btn btn-primary btn-sm" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -57,10 +58,12 @@
 
     <div id="mobile-nav" class="mobile-nav" aria-label="Navigasi seluler">
       <a href="#fitur">Fitur</a>
+      <a href="#harga">Harga</a>
       <a href="#cara-pasang">Cara Pasang</a>
+      <a href="#faq">FAQ</a>
       <a href="privacy.html">Kebijakan Privasi</a>
       <a href="terms.html">Syarat &amp; Ketentuan</a>
-      <a id="mobile-download-btn" class="btn btn-primary mobile-cta" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">Unduh APK Android</a>
+      <a id="mobile-download-btn" class="btn btn-primary mobile-cta" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">Unduh APK Android</a>
     </div>
   </header>
 
@@ -68,12 +71,13 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1>Catat nutrisi harian, lebih ringan dan menyenangkan.</h1>
+          <span class="hero-eyebrow">Aplikasi Nutrisi &amp; Gaya Hidup Sehat untuk Android</span>
+          <h1>Jaga pola makan tanpa ribet timbang satu-satu.</h1>
           <p class="hero-subtitle">
-            Kalora membantu Anda memantau kalori, makro, mikronutrisi, hidrasi, puasa, dan energi tubuh dalam satu aplikasi Android yang rapi, cepat, dan ramah dipakai setiap hari.
+            Foto piring makananmu, pindai barcode, atau catat minuman dalam hitungan detik. Kalora membantu kamu memantau kalori, makro, hidrasi, puasa, dan energi tubuh dalam satu aplikasi yang bersih dan ringan.
           </p>
           <div class="hero-cta-row">
-            <a id="hero-download-btn" class="btn btn-primary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+            <a id="hero-download-btn" class="btn btn-primary btn-lg" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
@@ -81,16 +85,25 @@
               </svg>
               Unduh untuk Android
             </a>
-            <a class="btn btn-secondary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/latest" target="_blank" rel="noopener noreferrer">
-              Lihat Catatan Rilis
+            <a class="btn btn-secondary btn-lg" href="#harga">
+              Lihat Harga
             </a>
           </div>
+          <p class="hero-trust">
+            <span>Gratis coba penuh 30 hari</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>Tanpa kartu kredit</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>Tanpa iklan</span>
+          </p>
           <p class="release-meta tabular">
-            <span>Versi terbaru <strong id="release-version">v2.16.1</strong></span>
+            <span>Versi <strong id="release-version">terbaru</strong></span>
             <span class="meta-dot" aria-hidden="true"></span>
             <span>Android arm64</span>
+            <span id="release-size-sep" class="meta-dot" aria-hidden="true" hidden></span>
+            <span id="release-size" hidden></span>
             <span class="meta-dot" aria-hidden="true"></span>
-            <span id="release-size">31,7 MB</span>
+            <a class="meta-link" href="https://github.com/cruzertkid/kalora-releases/releases/latest" target="_blank" rel="noopener noreferrer">Catatan rilis</a>
           </p>
         </div>
 
@@ -147,8 +160,8 @@
               <div class="mini-stats-row">
                 <div class="mini-stat">
                   <div class="mini-stat-label">Hidrasi</div>
-                  <div class="mini-stat-val water tabular">1.650 ml</div>
-                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-water" style="width: 75%;"></div></div>
+                  <div class="mini-stat-val water tabular">1.850 ml</div>
+                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-water" style="width: 82%;"></div></div>
                 </div>
                 <div class="mini-stat">
                   <div class="mini-stat-label">Energi Tubuh</div>
@@ -160,24 +173,24 @@
               <div class="mock-card">
                 <div class="meal-item">
                   <div>
-                    <div class="meal-name">Sarapan Oatmeal Buah</div>
+                    <div class="meal-name">Oatmeal Pisang &amp; Telur</div>
                     <div class="meal-time">07.30 · Foto AI</div>
                   </div>
                   <div class="meal-kcal tabular">410 kkal</div>
                 </div>
                 <div class="meal-item">
                   <div>
-                    <div class="meal-name">Nasi Ayam Panggang</div>
-                    <div class="meal-time">12.40 · Katalog</div>
+                    <div class="meal-name">Nasi Ayam Bakar</div>
+                    <div class="meal-time">12.40 · Foto AI</div>
                   </div>
                   <div class="meal-kcal tabular">680 kkal</div>
                 </div>
                 <div class="meal-item">
                   <div>
-                    <div class="meal-name">Yogurt Yunani Madu</div>
-                    <div class="meal-time">16.05 · Barcode</div>
+                    <div class="meal-name">Pocari Sweat · 350 ml</div>
+                    <div class="meal-time">16.05 · Barcode · +350 ml air</div>
                   </div>
-                  <div class="meal-kcal tabular">330 kkal</div>
+                  <div class="meal-kcal tabular">140 kkal</div>
                 </div>
               </div>
             </div>
@@ -260,9 +273,9 @@
               </div>
 
               <div class="mock-card">
-                <div class="meal-name" style="margin-bottom: 4px;">Privasi tetap di tangan Anda</div>
+                <div class="meal-name" style="margin-bottom: 4px;">Privasi tetap di tangan kamu</div>
                 <div class="meal-time" style="line-height: 1.5;">
-                  Hanya metrik yang Anda izinkan yang dibagikan. Foto makanan dan catatan pribadi tidak pernah ikut dikirim.
+                  Hanya metrik yang kamu izinkan yang dibagikan. Foto makanan dan catatan pribadimu tidak pernah ikut dikirim.
                 </div>
               </div>
             </div>
@@ -271,12 +284,42 @@
       </div>
     </section>
 
-    <section id="fitur" class="section section-surface">
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kenapa Sering Berhenti di Minggu Pertama?</span>
+          <h2>Mencatat makan seharusnya terasa ringan, bukan jadi beban baru.</h2>
+          <p>Banyak orang ingin mulai hidup lebih sehat tapi cepat menyerah karena aplikasi diet terasa rumit, kurang paham masakan sehari-hari di Indonesia, atau penuh iklan.</p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card">
+            <div class="story-badge brand">1</div>
+            <h3>Foto piring, langsung terhitung</h3>
+            <p>Tidak perlu menebak gramasi nasi padang, soto, atau lauk rumahan. Foto makananmu atau pindai barcode kemasan, Kalora AI merinci kalori, makro, dan mikronutrisinya otomatis.</p>
+          </article>
+
+          <article class="story-card">
+            <div class="story-badge water">2</div>
+            <h3>Minuman dicatat, hidrasi ikut terisi</h3>
+            <p>Saat kamu mencatat kopi, susu, atau minuman elektrolit dalam ml, asupan air harianmu ikut terhitung otomatis. Tersedia juga widget layar utama untuk catat air sekali ketuk.</p>
+          </article>
+
+          <article class="story-card">
+            <div class="story-badge fasting">3</div>
+            <h3>Konsisten bareng, bukan sendirian</h3>
+            <p>Hubungkan pasangan, keluarga, atau teman lewat Kalora Circle dengan kode QR untuk saling kirim check-in harian, sambil tetap memilih sendiri metrik yang ingin dibagikan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Fitur Utama</span>
-          <h2>Semua kebutuhan sehat harian dalam satu aplikasi rapi</h2>
-          <p>Dirancang agar pencatatan makan dan rutinitas tubuh terasa cepat, jelas, dan menyenangkan setiap hari.</p>
+          <h2>Semua kebutuhan sehat harianmu dalam satu aplikasi rapi</h2>
+          <p>Dirancang agar pencatatan makan, hidrasi, dan rutinitas tubuh kamu terasa cepat, jelas, dan menyenangkan setiap hari.</p>
         </div>
 
         <div class="features-grid">
@@ -288,7 +331,7 @@
               </svg>
             </div>
             <h3>Pindai Foto, Barcode &amp; Label</h3>
-            <p>Cukup foto makanan, scan barcode kemasan, atau ketik menu. Kalora AI menghitung estimasi kalori dan nutrisi otomatis serta menyediakan pencarian foto makanan.</p>
+            <p>Cukup foto makanan, scan barcode kemasan, atau ketik menu. Kalora AI menghitung estimasi kalori dan nutrisi otomatis serta menyediakan pencarian foto makanan dan minuman.</p>
           </article>
 
           <article class="feature-card">
@@ -299,7 +342,7 @@
               </svg>
             </div>
             <h3>Nutrisi Lengkap &amp; Mikronutrisi</h3>
-            <p>Pantau tidak hanya kalori, tetapi juga protein, karbohidrat, lemak, serat, gula, natrium, vitamin, dan mineral penting dengan persentase AKG harian.</p>
+            <p>Pantau tidak hanya kalori, tetapi juga protein, karbohidrat, lemak, serat, gula, natrium, vitamin, dan mineral penting dengan persentase AKG harianmu.</p>
           </article>
 
           <article class="feature-card">
@@ -309,7 +352,7 @@
               </svg>
             </div>
             <h3>Energi Tubuh &amp; Health Connect</h3>
-            <p>Sinkronkan langkah, kalori aktif, tidur, dan sesi olahraga dari Health Connect untuk melihat kurva energi tubuh harian dan riwayat aktivitas Anda.</p>
+            <p>Sinkronkan langkah, kalori aktif, tidur, dan sesi olahraga kamu dari Health Connect untuk melihat kurva energi tubuh harian dan riwayat aktivitas.</p>
           </article>
 
           <article class="feature-card">
@@ -318,8 +361,8 @@
                 <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
               </svg>
             </div>
-            <h3>Hidrasi &amp; Puasa Intermiten</h3>
-            <p>Catat asupan air sekali ketuk lengkap dengan widget layar utama, serta pantau target puasa intermiten lewat timer dan kalender bulanan yang intuitif.</p>
+            <h3>Hidrasi Otomatis &amp; Puasa Intermiten</h3>
+            <p>Asupan air ikut bertambah otomatis saat kamu mencatat minuman dalam ml, lengkap dengan widget layar utama, timer puasa, dan kalender bulanan yang intuitif.</p>
           </article>
 
           <article class="feature-card">
@@ -332,7 +375,7 @@
               </svg>
             </div>
             <h3>Kalora Circle</h3>
-            <p>Saling dukung gaya hidup sehat bersama pasangan, keluarga, atau teman lewat kode QR. Kirim check-in harian dan tetap atur sendiri metrik yang dibagikan.</p>
+            <p>Saling dukung gaya hidup sehat bersama pasangan, keluarga, atau teman lewat kode QR. Kirim check-in harian dan tetap atur sendiri metrik yang kamu bagikan.</p>
           </article>
 
           <article class="feature-card">
@@ -342,45 +385,121 @@
               </svg>
             </div>
             <h3>Cadangan Cloud &amp; Google Drive</h3>
-            <p>Data tetap tersimpan aman di perangkat Anda, dan dapat dicadangkan secara privat ke akun Kalora serta folder tersembunyi Google Drive pribadi saat ganti HP.</p>
+            <p>Data tetap tersimpan aman di perangkatmu, dan bisa dicadangkan secara privat ke akun Kalora serta folder tersembunyi Google Drive pribadi saat kamu ganti HP.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section id="harga" class="section section-surface">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Nyaman &amp; Aman</span>
-          <h2>Dibangun dengan fokus pada privasi dan kemudahan</h2>
+          <span class="section-eyebrow">Harga Transparan</span>
+          <h2>Coba penuh 30 hari gratis, lanjut hanya jika cocok untukmu</h2>
+          <p>Semua fitur terbuka penuh selama 30 hari pertama tanpa kartu kredit. Setelahnya, pilih paket yang paling nyaman.</p>
         </div>
 
-        <div class="highlights-grid">
-          <div class="highlight-card">
-            <div class="highlight-stat">30 Hari</div>
-            <h3>Uji Coba Penuh Gratis</h3>
-            <p>Pengguna baru dapat mencoba seluruh fitur Kalora secara penuh selama 30 hari sebelum memutuskan berlangganan Kalora Pro.</p>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <h3>Bulanan</h3>
+              <p class="pricing-sub">Fleksibel, bisa berhenti kapan saja</p>
+            </div>
+            <div class="pricing-price tabular">
+              <span class="price-amount">Rp 39.000</span>
+              <span class="price-period">/ bulan</span>
+            </div>
+            <ul class="pricing-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Semua fitur Kalora AI &amp; mikronutrisi penuh</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Energi Tubuh &amp; sinkronisasi Health Connect</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Kalora Circle hingga 3 anggota</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Cadangan Cloud &amp; Google Drive pribadi</span>
+              </li>
+            </ul>
+            <a class="btn btn-secondary pricing-cta" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">Mulai Uji Coba Gratis</a>
+          </article>
+
+          <article class="pricing-card is-featured">
+            <span class="pricing-badge">Hemat 47%</span>
+            <div class="pricing-head">
+              <h3>Tahunan</h3>
+              <p class="pricing-sub tabular">Setara ~Rp 20.750 / bulan</p>
+            </div>
+            <div class="pricing-price tabular">
+              <span class="price-amount">Rp 249.000</span>
+              <span class="price-period">/ tahun</span>
+            </div>
+            <ul class="pricing-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Semua fitur paket Bulanan sepanjang tahun</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Hemat Rp 219.000 dibanding bayar bulanan</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Pembaruan aplikasi langsung &amp; terverifikasi</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Prioritas pengembangan fitur baru</span>
+              </li>
+            </ul>
+            <a class="btn btn-primary pricing-cta" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">Coba Gratis 30 Hari</a>
+          </article>
+        </div>
+
+        <div class="pricing-perks">
+          <div class="perk-item">
+            <div class="perk-icon success" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Reward Pengguna Aktif</strong>
+              <p class="tabular">Catat makan atau hidrasi minimal 20 hari dalam 30 hari terakhir untuk membuka harga apresiasi <b>Rp 199.000 / tahun</b> (~Rp 16.583 / bulan).</p>
+            </div>
           </div>
-          <div class="highlight-card">
-            <div class="highlight-stat success">100% Milik Anda</div>
-            <h3>Data &amp; Foto Tetap Privat</h3>
-            <p>Kami tidak menjual riwayat makan atau foto Anda kepada pengiklan. Ekspor, pulihkan, atau hapus data kapan saja dari menu Tentang dan Akun.</p>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-stat water">SHA-256</div>
-            <h3>Pembaruan Terverifikasi</h3>
-            <p>Setiap pembaruan versi terbaru dapat diunduh langsung dari dalam aplikasi dengan verifikasi keaslian berkas secara otomatis.</p>
+
+          <div class="perk-item">
+            <div class="perk-icon brand" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <line x1="19" y1="8" x2="19" y2="14"/>
+                <line x1="22" y1="11" x2="16" y2="11"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Tambahan Slot Circle</strong>
+              <p class="tabular">Ingin mengajak lebih dari 3 anggota di Kalora Circle? Tersedia add-on <b>Rp 12.000 / slot / bulan</b>.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="cara-pasang" class="section section-surface">
+    <section id="cara-pasang" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Cara Pasang</span>
-          <h2>Mulai gunakan Kalora dalam 3 langkah mudah</h2>
-          <p>Hanya membutuhkan perangkat Android arm64 dan beberapa detik untuk pemasangan.</p>
+          <h2>Mulai pakai Kalora dalam 3 langkah mudah</h2>
+          <p>Hanya perlu perangkat Android arm64. Karena rilis awal dibagikan langsung sebelum hadir di Play Store, Android biasanya menampilkan izin pemasangan sekali di awal.</p>
         </div>
 
         <div class="steps-grid">
@@ -392,28 +511,121 @@
           <div class="step-card">
             <div class="step-num tabular">2</div>
             <h3>Izinkan Pemasangan</h3>
-            <p>Buka berkas APK yang sudah diunduh. Jika diminta Android, aktifkan izin pemasangan dari browser atau pengelola berkas Anda.</p>
+            <p>Buka berkas APK yang sudah diunduh. Jika Android menampilkan peringatan aplikasi di luar Play Store, hal itu normal; cukup izinkan pemasangan dari browser atau pengelola berkas kamu.</p>
           </div>
           <div class="step-card">
             <div class="step-num tabular">3</div>
             <h3>Atur Target &amp; Mulai</h3>
-            <p>Selesaikan profil singkat agar Kalora menghitung target kalori dan makro harian Anda. Pembaruan berikutnya cukup langsung dari dalam aplikasi.</p>
+            <p>Selesaikan profil singkat agar Kalora menghitung target kalori dan makro harianmu. Pembaruan berikutnya otomatis tersedia di dalam aplikasi dengan verifikasi SHA-256.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pertanyaan Umum</span>
+          <h2>Hal yang sering ditanyakan sebelum mencoba</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>Kenapa muncul peringatan Android saat memasang APK?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Peringatan itu muncul untuk semua aplikasi Android yang dipasang langsung dari luar Google Play Store. Selama kamu mengunduhnya dari halaman resmi ini atau GitHub Releases Kalora, berkas APK ditandatangani secara konsisten dan setiap pembaruan diperiksa otomatis dengan checksum SHA-256.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah masakan Indonesia seperti nasi padang, warteg, atau soto bisa dikenali?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Bisa. Kalora AI dilatih untuk memahami beragam menu harian di Indonesia, mulai dari nasi padang, soto, bakso, lauk warteg, hingga minuman kemasan lewat pemindaian barcode. Kamu tetap bisa mengedit porsi, bahan, atau gramasi jika ingin hasil yang lebih presisi.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah gratis? Apa yang terjadi setelah uji coba 30 hari selesai?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Ya, 30 hari pertama gratis penuh tanpa kartu kredit dan tanpa iklan. Setelah masa uji coba selesai, kamu bisa memilih lanjut berlangganan Kalora Pro (Bulanan Rp 39.000 atau Tahunan Rp 249.000, atau harga apresiasi Rp 199.000/tahun jika aktif mencatat minimal 20 hari). Data lokal kamu tetap aman dan bisa diekspor kapan saja.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah data makan dan foto saya dilihat atau dijual ke pihak lain?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Tidak. Kami tidak pernah menjual riwayat makan atau foto makanan kamu kepada pengiklan. Data utama disimpan di perangkatmu, cadangan foto masuk ke folder tersembunyi Google Drive pribadimu, dan di Kalora Circle hanya metrik yang kamu izinkan saja yang dibagikan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah bisa tersambung ke smartwatch atau Huawei Health?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Bisa, melalui Google Health Connect. Kalora dapat membaca langkah, kalori aktif, durasi tidur, dan sesi olahraga dari aplikasi yang terhubung ke Health Connect (termasuk data Huawei Health yang disinkronkan lewat Health Sync) untuk menghitung kurva Energi Tubuh harianmu.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Apakah Kalora menggantikan dokter atau ahli gizi?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Tidak. Kalora adalah alat bantu pencatatan nutrisi dan kebiasaan sehat sehari-hari, bukan alat medis atau pengganti konsultasi tenaga kesehatan. Jika kamu memiliki kondisi medis tertentu, tetap ikuti arahan dokter atau ahli gizi.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="founder-card">
+          <div class="founder-avatar" aria-hidden="true">EH</div>
+          <div class="founder-body">
+            <span class="section-eyebrow">Tentang Pembuat Kalora</span>
+            <h2>Halo, aku Eka Hary</h2>
+            <p>
+              Kalora berawal dari perjalananku sendiri untuk memperbaiki kualitas hidup, dimulai dari hal paling dasar: apa yang dimakan, aktivitas harian, berat badan, hingga kualitas tidur yang sempat terganggu sleep apnea.
+            </p>
+            <p>
+              Aku membangun Kalora supaya mencatat kebiasaan sehat terasa ringan, paham makanan sehari-hari di Indonesia, dan tetap menghargai privasi penggunanya. Semoga Kalora juga bisa menemani langkah sehat kamu setiap hari.
+            </p>
+          </div>
+        </div>
+        <p class="disclaimer-note">
+          Catatan: Kalora adalah alat bantu pencatatan gaya hidup sehat sehari-hari, bukan pengganti diagnosis, saran medis, atau konsultasi dokter maupun ahli gizi.
+        </p>
       </div>
     </section>
 
     <section class="cta-section">
       <div class="container">
         <div class="cta-card">
-          <h2>Siap menjalani hari yang lebih sehat?</h2>
-          <p>Unduh Kalora untuk Android sekarang dan mulai catat pola makan, hidrasi, serta energi tubuh Anda dengan lebih ringan.</p>
+          <h2>Siap mulai hidup lebih sehat dengan cara yang lebih ringan?</h2>
+          <p>Unduh Kalora untuk Android sekarang dan mulai catat makan, minuman, hidrasi, serta energi tubuh kamu tanpa ribet.</p>
           <div class="cta-actions">
-            <a id="cta-download-btn" class="btn btn-primary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+            <a id="cta-download-btn" class="btn btn-primary btn-lg" data-download-apk href="https://github.com/cruzertkid/kalora-releases/releases/latest">
               Unduh Kalora APK
             </a>
             <a class="btn btn-secondary btn-lg" href="privacy.html">Baca Kebijakan Privasi</a>
           </div>
+          <p class="cta-trust">Gratis 30 hari penuh · Tanpa iklan · Verifikasi SHA-256</p>
         </div>
       </div>
     </section>
