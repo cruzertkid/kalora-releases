@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalora - Catat Nutrisi, Hidrasi, Puasa &amp; Energi Tubuh</title>
+  <meta name="description" content="Aplikasi Android ringan dan cerah untuk mencatat kalori, makro, mikronutrisi, hidrasi, puasa intermiten, energi tubuh, dan berbagi progres bersama Kalora Circle.">
+  <meta property="og:title" content="Kalora - Catat Nutrisi Harian Lebih Ringan">
+  <meta property="og:description" content="Pindai foto makanan, barcode, atau label nutrisi. Pantau hidrasi, puasa, energi tubuh, dan progres keluarga dalam satu tempat yang rapi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cruzertkid.github.io/kalora-releases/">
+  <meta property="og:image" content="https://cruzertkid.github.io/kalora-releases/assets/kalora_logo.png">
+  <link rel="icon" type="image/png" href="assets/kalora_logo.png">
+  <link rel="apple-touch-icon" href="assets/kalora_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="index.html" aria-label="Kalora Beranda">
+        <img class="brand-logo" src="assets/kalora_logo.png" alt="Logo Kalora" width="36" height="36">
+        <span>Kalora</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#cara-pasang">Cara Pasang</a></li>
+          <li><a href="privacy.html">Privasi</a></li>
+          <li><a href="terms.html">Ketentuan</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-download-btn" class="btn btn-primary btn-sm" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Unduh APK
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" aria-label="Navigasi seluler">
+      <a href="#fitur">Fitur</a>
+      <a href="#cara-pasang">Cara Pasang</a>
+      <a href="privacy.html">Kebijakan Privasi</a>
+      <a href="terms.html">Syarat &amp; Ketentuan</a>
+      <a id="mobile-download-btn" class="btn btn-primary mobile-cta" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">Unduh APK Android</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Catat nutrisi harian, lebih ringan dan menyenangkan.</h1>
+          <p class="hero-subtitle">
+            Kalora membantu Anda memantau kalori, makro, mikronutrisi, hidrasi, puasa, dan energi tubuh dalam satu aplikasi Android yang rapi, cepat, dan ramah dipakai setiap hari.
+          </p>
+          <div class="hero-cta-row">
+            <a id="hero-download-btn" class="btn btn-primary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Unduh untuk Android
+            </a>
+            <a class="btn btn-secondary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+              Lihat Catatan Rilis
+            </a>
+          </div>
+          <p class="release-meta tabular">
+            <span>Versi terbaru <strong id="release-version">v2.16.1</strong></span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>Android arm64</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span id="release-size">31,7 MB</span>
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-label="Pratinjau tampilan aplikasi Kalora">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-topbar">
+              <div>
+                <div class="phone-greeting">Halo, Selamat Pagi</div>
+                <div class="phone-date">Kamis, 31 Desember</div>
+              </div>
+              <img src="assets/kalora_logo.png" alt="" width="28" height="28" style="border-radius: 9px;">
+            </div>
+
+            <div class="phone-tabs" role="tablist" aria-label="Pratinjau layar Kalora">
+              <button class="phone-tab is-active" type="button" role="tab" aria-selected="true" data-phone-tab="ringkasan">Beranda</button>
+              <button class="phone-tab" type="button" role="tab" aria-selected="false" data-phone-tab="energi">Energi</button>
+              <button class="phone-tab" type="button" role="tab" aria-selected="false" data-phone-tab="circle">Circle</button>
+            </div>
+
+            <!-- Tab 1: Beranda -->
+            <div class="phone-panel is-active" data-phone-panel="ringkasan">
+              <div class="mock-card">
+                <div class="ring-summary">
+                  <svg class="ring-svg" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="#ECEEF2" stroke-width="10"/>
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="#FF6D1D" stroke-width="10" stroke-linecap="round"
+                      stroke-dasharray="251.2" stroke-dashoffset="72" transform="rotate(-90 50 50)"/>
+                    <text x="50" y="48" text-anchor="middle" class="ring-center-label tabular">580</text>
+                    <text x="50" y="61" text-anchor="middle" class="ring-center-sub">tersisa</text>
+                  </svg>
+                  <div class="ring-stats">
+                    <div class="ring-title">Kalori Hari Ini</div>
+                    <div class="ring-kcal tabular">1.420 <span>/ 2.000 kkal</span></div>
+                    <div class="macro-list">
+                      <div class="macro-row">
+                        <div class="macro-head"><span>Protein</span><strong class="tabular">84 / 110 g</strong></div>
+                        <div class="bar-track"><div class="bar-fill bar-protein" style="width: 76%;"></div></div>
+                      </div>
+                      <div class="macro-row">
+                        <div class="macro-head"><span>Karbo</span><strong class="tabular">162 / 225 g</strong></div>
+                        <div class="bar-track"><div class="bar-fill bar-carbs" style="width: 72%;"></div></div>
+                      </div>
+                      <div class="macro-row">
+                        <div class="macro-head"><span>Lemak</span><strong class="tabular">44 / 65 g</strong></div>
+                        <div class="bar-track"><div class="bar-fill bar-fat" style="width: 68%;"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-stats-row">
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Hidrasi</div>
+                  <div class="mini-stat-val water tabular">1.650 ml</div>
+                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-water" style="width: 75%;"></div></div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Energi Tubuh</div>
+                  <div class="mini-stat-val energy tabular">84 / 100</div>
+                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-brand" style="width: 84%;"></div></div>
+                </div>
+              </div>
+
+              <div class="mock-card">
+                <div class="meal-item">
+                  <div>
+                    <div class="meal-name">Sarapan Oatmeal Buah</div>
+                    <div class="meal-time">07.30 · Foto AI</div>
+                  </div>
+                  <div class="meal-kcal tabular">410 kkal</div>
+                </div>
+                <div class="meal-item">
+                  <div>
+                    <div class="meal-name">Nasi Ayam Panggang</div>
+                    <div class="meal-time">12.40 · Katalog</div>
+                  </div>
+                  <div class="meal-kcal tabular">680 kkal</div>
+                </div>
+                <div class="meal-item">
+                  <div>
+                    <div class="meal-name">Yogurt Yunani Madu</div>
+                    <div class="meal-time">16.05 · Barcode</div>
+                  </div>
+                  <div class="meal-kcal tabular">330 kkal</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Energi & Puasa -->
+            <div class="phone-panel" data-phone-panel="energi">
+              <div class="mock-card">
+                <div class="ring-title">Kesiapan Tubuh Hari Ini</div>
+                <div class="energy-head">
+                  <div class="energy-score tabular">84</div>
+                  <span class="energy-badge">Prima</span>
+                </div>
+                <svg viewBox="0 0 260 66" width="100%" height="66" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="energyFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#FF6D1D" stop-opacity="0.24"/>
+                      <stop offset="100%" stop-color="#FF6D1D" stop-opacity="0.01"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,48 C30,44 50,18 90,14 C135,10 170,22 205,28 C230,32 248,26 260,24 L260,66 L0,66 Z" fill="url(#energyFill)"/>
+                  <path d="M0,48 C30,44 50,18 90,14 C135,10 170,22 205,28 C230,32 248,26 260,24" fill="none" stroke="#FF6D1D" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="205" cy="28" r="5" fill="#FF6D1D" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+                <div class="macro-head" style="margin-top: 6px;">
+                  <span>Tidur 7 jam 40 mnt</span>
+                  <strong>Health Connect</strong>
+                </div>
+              </div>
+
+              <div class="mock-card">
+                <div class="ring-title">Puasa Intermiten 16:8</div>
+                <div class="ring-kcal tabular" style="margin-bottom: 8px;">14 jam 20 mnt <span>berjalan</span></div>
+                <div class="bar-track" style="height: 8px;"><div class="bar-fill bar-fasting" style="width: 89%;"></div></div>
+                <div class="macro-head" style="margin-top: 8px;">
+                  <span>Mulai 20.00</span>
+                  <strong>Target 12.00</strong>
+                </div>
+              </div>
+
+              <div class="mini-stats-row">
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Langkah</div>
+                  <div class="mini-stat-val tabular">8.420</div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Kalori Aktif</div>
+                  <div class="mini-stat-val energy tabular">390 kkal</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Circle -->
+            <div class="phone-panel" data-phone-panel="circle">
+              <div class="mock-card">
+                <div class="ring-title" style="margin-bottom: 6px;">Kalora Circle Hari Ini</div>
+                <div class="circle-member">
+                  <div class="circle-avatar orange">R</div>
+                  <div class="circle-info">
+                    <div class="circle-name">Rani</div>
+                    <div class="circle-sub tabular">1.380 / 1.850 kkal · Air 1,5 L</div>
+                  </div>
+                  <span class="circle-pill">Check-in</span>
+                </div>
+                <div class="circle-member">
+                  <div class="circle-avatar blue">B</div>
+                  <div class="circle-info">
+                    <div class="circle-name">Bima</div>
+                    <div class="circle-sub tabular">1.620 / 2.200 kkal · 7.900 langkah</div>
+                  </div>
+                  <span class="circle-pill">Aktif</span>
+                </div>
+                <div class="circle-member">
+                  <div class="circle-avatar rose">M</div>
+                  <div class="circle-info">
+                    <div class="circle-name">Mama</div>
+                    <div class="circle-sub tabular">1.150 / 1.600 kkal · Puasa 12 jam</div>
+                  </div>
+                  <span class="circle-pill">Check-in</span>
+                </div>
+              </div>
+
+              <div class="mock-card">
+                <div class="meal-name" style="margin-bottom: 4px;">Privasi tetap di tangan Anda</div>
+                <div class="meal-time" style="line-height: 1.5;">
+                  Hanya metrik yang Anda izinkan yang dibagikan. Foto makanan dan catatan pribadi tidak pernah ikut dikirim.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Fitur Utama</span>
+          <h2>Semua kebutuhan sehat harian dalam satu aplikasi rapi</h2>
+          <p>Dirancang agar pencatatan makan dan rutinitas tubuh terasa cepat, jelas, dan menyenangkan setiap hari.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon brand" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <h3>Pindai Foto, Barcode &amp; Label</h3>
+            <p>Cukup foto makanan, scan barcode kemasan, atau ketik menu. Kalora AI menghitung estimasi kalori dan nutrisi otomatis serta menyediakan pencarian foto makanan.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon protein" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"/>
+                <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+              </svg>
+            </div>
+            <h3>Nutrisi Lengkap &amp; Mikronutrisi</h3>
+            <p>Pantau tidak hanya kalori, tetapi juga protein, karbohidrat, lemak, serat, gula, natrium, vitamin, dan mineral penting dengan persentase AKG harian.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon carbs" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </div>
+            <h3>Energi Tubuh &amp; Health Connect</h3>
+            <p>Sinkronkan langkah, kalori aktif, tidur, dan sesi olahraga dari Health Connect untuk melihat kurva energi tubuh harian dan riwayat aktivitas Anda.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon water" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <h3>Hidrasi &amp; Puasa Intermiten</h3>
+            <p>Catat asupan air sekali ketuk lengkap dengan widget layar utama, serta pantau target puasa intermiten lewat timer dan kalender bulanan yang intuitif.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fasting" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Kalora Circle</h3>
+            <p>Saling dukung gaya hidup sehat bersama pasangan, keluarga, atau teman lewat kode QR. Kirim check-in harian dan tetap atur sendiri metrik yang dibagikan.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon success" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              </svg>
+            </div>
+            <h3>Cadangan Cloud &amp; Google Drive</h3>
+            <p>Data tetap tersimpan aman di perangkat Anda, dan dapat dicadangkan secara privat ke akun Kalora serta folder tersembunyi Google Drive pribadi saat ganti HP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Nyaman &amp; Aman</span>
+          <h2>Dibangun dengan fokus pada privasi dan kemudahan</h2>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <div class="highlight-stat">30 Hari</div>
+            <h3>Uji Coba Penuh Gratis</h3>
+            <p>Pengguna baru dapat mencoba seluruh fitur Kalora secara penuh selama 30 hari sebelum memutuskan berlangganan Kalora Pro.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-stat success">100% Milik Anda</div>
+            <h3>Data &amp; Foto Tetap Privat</h3>
+            <p>Kami tidak menjual riwayat makan atau foto Anda kepada pengiklan. Ekspor, pulihkan, atau hapus data kapan saja dari menu Tentang dan Akun.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-stat water">SHA-256</div>
+            <h3>Pembaruan Terverifikasi</h3>
+            <p>Setiap pembaruan versi terbaru dapat diunduh langsung dari dalam aplikasi dengan verifikasi keaslian berkas secara otomatis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cara-pasang" class="section section-surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Cara Pasang</span>
+          <h2>Mulai gunakan Kalora dalam 3 langkah mudah</h2>
+          <p>Hanya membutuhkan perangkat Android arm64 dan beberapa detik untuk pemasangan.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num tabular">1</div>
+            <h3>Unduh Berkas APK</h3>
+            <p>Ketuk tombol Unduh APK di halaman ini untuk mendapatkan rilis resmi terbaru Kalora langsung dari halaman rilis GitHub.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num tabular">2</div>
+            <h3>Izinkan Pemasangan</h3>
+            <p>Buka berkas APK yang sudah diunduh. Jika diminta Android, aktifkan izin pemasangan dari browser atau pengelola berkas Anda.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num tabular">3</div>
+            <h3>Atur Target &amp; Mulai</h3>
+            <p>Selesaikan profil singkat agar Kalora menghitung target kalori dan makro harian Anda. Pembaruan berikutnya cukup langsung dari dalam aplikasi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Siap menjalani hari yang lebih sehat?</h2>
+          <p>Unduh Kalora untuk Android sekarang dan mulai catat pola makan, hidrasi, serta energi tubuh Anda dengan lebih ringan.</p>
+          <div class="cta-actions">
+            <a id="cta-download-btn" class="btn btn-primary btn-lg" href="https://github.com/cruzertkid/kalora-releases/releases/download/v2.16.1/Kalora-v2.16.1-arm64.apk">
+              Unduh Kalora APK
+            </a>
+            <a class="btn btn-secondary btn-lg" href="privacy.html">Baca Kebijakan Privasi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/kalora_logo.png" alt="Logo Kalora" width="28" height="28">
+        <span>Kalora</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Kebijakan Privasi</a>
+        <a href="terms.html">Syarat &amp; Ketentuan</a>
+        <a href="https://github.com/cruzertkid/kalora-releases/releases" target="_blank" rel="noopener noreferrer">Semua Rilis</a>
+      </div>
+      <div class="footer-copy">&copy; 2026 Kalora. Hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
