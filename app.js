@@ -15,21 +15,88 @@
     });
   }
 
-  // Interactive phone preview tabs
+  // Interactive phone preview tabs (Floating Bottom Dock)
   const tabs = document.querySelectorAll('[data-phone-tab]');
   const panels = document.querySelectorAll('[data-phone-panel]');
+  const viewport = document.querySelector('.kphone-viewport');
+
+  function switchPhoneTab(target) {
+    if (!target) return;
+    tabs.forEach((t) => {
+      const active = t.getAttribute('data-phone-tab') === target;
+      t.classList.toggle('is-active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    panels.forEach((p) => {
+      p.classList.toggle('is-active', p.getAttribute('data-phone-panel') === target);
+    });
+    if (viewport) viewport.scrollTop = 0;
+  }
+
   tabs.forEach((tab) => {
     tab.addEventListener('click', () => {
-      const target = tab.getAttribute('data-phone-tab');
-      tabs.forEach((t) => {
-        const active = t === tab;
-        t.classList.toggle('is-active', active);
-        t.setAttribute('aria-selected', active ? 'true' : 'false');
-      });
-      panels.forEach((p) => {
-        p.classList.toggle('is-active', p.getAttribute('data-phone-panel') === target);
+      switchPhoneTab(tab.getAttribute('data-phone-tab'));
+    });
+  });
+
+  document.querySelectorAll('[data-phone-go]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchPhoneTab(btn.getAttribute('data-phone-go'));
+    });
+  });
+
+  // Live hydration quick-add buttons (synced across Beranda & Puasa)
+  let waterMl = 3250;
+  const waterEls = document.querySelectorAll('[data-water-total]');
+  document.querySelectorAll('[data-water-delta]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const delta = Number(btn.getAttribute('data-water-delta') || '0');
+      waterMl = Math.max(0, Math.min(9000, waterMl + delta));
+      waterEls.forEach((el) => {
+        el.textContent = String(waterMl);
       });
     });
+  });
+
+  // Progres range switcher (7 / 14 / 30 Hari)
+  const rangeData = {
+    '7': { label: '7 hari terakhir', cal: '2.103', streak: '7/7 hr', sub: 'Streak 7 hari beruntun' },
+    '14': { label: '14 hari terakhir', cal: '2.048', streak: '13/14 hr', sub: '93% konsisten' },
+    '30': { label: '30 hari terakhir', cal: '2.012', streak: '26/30 hr', sub: 'Lolos Reward Aktif!' },
+  };
+  const rangeBtns = document.querySelectorAll('[data-range]');
+  const rangeLabel = document.querySelector('[data-range-label]');
+  const kpiCal = document.querySelector('[data-kpi-cal]');
+  const kpiStreak = document.querySelector('[data-kpi-streak]');
+  const kpiSub = document.querySelector('[data-kpi-sub]');
+  rangeBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-range');
+      const info = rangeData[key];
+      if (!info) return;
+      rangeBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+      if (rangeLabel) rangeLabel.textContent = info.label;
+      if (kpiCal) kpiCal.textContent = info.cal;
+      if (kpiStreak) kpiStreak.textContent = info.streak;
+      if (kpiSub) kpiSub.textContent = info.sub;
+    });
+  });
+
+  // Interactive bottom-sheet drawers inside phone mockup
+  const sheets = document.querySelectorAll('[data-phone-sheet]');
+  function closeAllSheets() {
+    sheets.forEach((s) => { s.hidden = true; });
+  }
+  document.querySelectorAll('[data-open-sheet]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-open-sheet');
+      closeAllSheets();
+      const el = document.querySelector('[data-phone-sheet="' + target + '"]');
+      if (el) el.hidden = false;
+    });
+  });
+  document.querySelectorAll('[data-close-sheet]').forEach((btn) => {
+    btn.addEventListener('click', closeAllSheets);
   });
 
   // Dynamic latest APK release metadata from GitHub Releases (no hardcoded versions)
