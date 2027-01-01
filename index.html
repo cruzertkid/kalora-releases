@@ -816,9 +816,27 @@
                   <strong>Detail Makanan</strong>
                   <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
                 </div>
+                <img class="kp-sheet-photo" src="assets/contoh_piring_kalora.jpg" alt="Foto piring nasi putih dengan ayam suir, ikan cue, terong balado, telur ceplok dan sayur" width="800" height="476" loading="lazy" />
                 <div class="kp-sheet-meal-title">Nasi putih dengan ayam suir, ikan cue, terong balado, telur ceplok dan sayur</div>
-                <div class="kp-sheet-badges"><span>Pindai AI</span><span>470g</span><span>6 bahan</span></div>
+                <div class="kp-sheet-badges"><span>&#10024; Pindai AI</span><span>470g</span><span>6 bahan</span></div>
                 <div class="kp-sheet-energy tabular"><span>Total Energi</span><strong>740 kkal</strong></div>
+                <div class="kp-macro-stack" style="margin-bottom:6px;" aria-hidden="true">
+                  <span style="width:26%;background:#F43F5E"></span>
+                  <span style="width:30%;background:#F59E0B"></span>
+                  <span style="width:44%;background:#3B82F6"></span>
+                </div>
+                <div class="kp-circle-macros tabular" style="margin-bottom:8px;">
+                  <div><strong style="color:#E11D48">47,0g</strong><small>Protein 26%</small></div>
+                  <div><strong style="color:#D97706">54,5g</strong><small>Karbo 30%</small></div>
+                  <div><strong style="color:#2563EB">35,9g</strong><small>Lemak 44%</small></div>
+                </div>
+                <div class="kp-sheet-subhead">Mikronutrien Utama</div>
+                <div class="kp-micro-boxes tabular" style="margin-bottom:8px;">
+                  <div><small>Serat</small><strong style="color:#15803D">4,0g</strong></div>
+                  <div><small>Gula</small><strong style="color:#D97706">5,2g</strong></div>
+                  <div><small>Natrium</small><strong style="color:#0284C7">1045 mg</strong></div>
+                </div>
+                <div class="kp-sheet-subhead">Komponen Bahan (6 bahan)</div>
                 <div class="kp-sheet-items tabular">
                   <div><span>Nasi Putih &middot; 150g</span><strong>195 kkal</strong></div>
                   <div><span>Ayam Suir &middot; 50g</span><strong>110 kkal</strong></div>
@@ -832,30 +850,87 @@
 
             <div class="kphone-sheet" data-phone-sheet="energy" hidden>
               <div class="kphone-sheet-backdrop" data-close-sheet></div>
-              <div class="kphone-sheet-panel">
+              <div class="kphone-sheet-panel kp-sheet-scroll-bg">
                 <div class="kphone-sheet-handle"></div>
                 <div class="kphone-sheet-head">
-                  <strong>Energi Tubuh</strong>
+                  <div class="kp-inline-title">
+                    <span class="kp-bolt-badge is-red" aria-hidden="true">&#9889;</span>
+                    <div><strong>Energi Tubuh</strong><div class="kp-sub-caption">Cadangan &amp; Kesiapan Energi Harian</div></div>
+                  </div>
                   <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
                 </div>
-                <div class="kp-energy-sheet-top tabular">
+
+                <!-- Card 1: Status & Baseline -->
+                <div class="kp-card kp-energy-sheet-top tabular">
                   <div class="kp-energy-big">34%</div>
-                  <div>
+                  <div style="flex:1;min-width:0;">
                     <div class="kp-energy-pills"><em class="is-low">Menurun</em><span>Stres Tinggi</span></div>
+                    <div class="kp-baseline-pill">Baseline Personal (12/30 hr)</div>
                     <small>Pagi: 96% &middot; Sisa Sebelum Tidur: 40%</small>
                   </div>
                 </div>
-                <svg viewBox="0 0 260 72" width="100%" height="72" aria-hidden="true" style="margin:8px 0;">
-                  <path d="M0,10 L40,22 L80,28 L130,40 L190,52 L260,62 L260,72 L0,72 Z" fill="rgba(220,38,38,0.14)"/>
-                  <path d="M0,10 L40,22 L80,28 L130,40 L190,52 L260,62" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
-                  <circle cx="0" cy="10" r="4" fill="#DC2626"/>
-                  <circle cx="260" cy="62" r="4" fill="#DC2626"/>
-                </svg>
-                <div class="kp-sheet-items tabular">
-                  <div><span>Isi Ulang Tidur</span><strong style="color:#15803D">+62%</strong></div>
-                  <div><span>Bonus Tidur Dalam/REM</span><strong style="color:#6366F1">+5,0%</strong></div>
-                  <div><span>Bahan Bakar Nutrisi</span><strong style="color:#15803D">+6%</strong></div>
-                  <div><span>Hidrasi</span><strong style="color:#0284C7">+6%</strong></div>
+
+                <!-- Card 2: Kurva Energi Hari Ini -->
+                <div class="kp-card">
+                  <strong style="display:block;font-size:0.78rem;margin-bottom:5px;">Kurva Energi Hari Ini</strong>
+                  <div class="kp-drop-pill tabular">Drop terbesar pukul 08:00 (-9,5%)</div>
+                  <div class="kp-curve-box tabular">
+                    <div><strong>05:36 &middot; 96%</strong> <span>0%</span></div>
+                    <small>Baseline pagi &middot; 81 bpm</small>
+                  </div>
+                  <svg viewBox="0 0 260 76" width="100%" height="76" aria-hidden="true" style="margin:6px 0 2px;">
+                    <line x1="0" y1="12" x2="260" y2="12" stroke="#F3F4F6" stroke-width="1"/>
+                    <line x1="0" y1="42" x2="260" y2="42" stroke="#F3F4F6" stroke-width="1"/>
+                    <path d="M8,12 L40,18 L66,26 L98,24 L132,35 L186,49 L252,60 L252,72 L8,72 Z" fill="rgba(220,38,38,0.14)"/>
+                    <path d="M8,12 L40,18 L66,26 L98,24 L132,35 L186,49 L252,60" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+                    <circle cx="8" cy="12" r="3.5" fill="#DC2626"/>
+                    <circle cx="66" cy="26" r="3" fill="#DC2626"/>
+                    <circle cx="252" cy="60" r="3.5" fill="#DC2626"/>
+                  </svg>
+                  <div class="kp-weight-dates tabular"><span>05:36</span><span>22:00</span></div>
+                </div>
+
+                <!-- Card 3: Pemulihan Tidur & Biometrik -->
+                <div class="kp-card">
+                  <strong style="display:block;font-size:0.78rem;margin-bottom:6px;">Pemulihan Tidur &amp; Biometrik</strong>
+                  <div class="kp-sheet-items tabular">
+                    <div><span>Sisa Sebelum Tidur</span><strong>40%</strong></div>
+                    <div><span>Isi Ulang Tidur</span><strong style="color:#15803D">+62%</strong></div>
+                    <div><span>Bonus Tidur Dalam/REM</span><strong style="color:#6366F1">+5,0%</strong></div>
+                    <div><span>Utang Tidur 7 Hr (4j 28m)</span><strong style="color:#DC2626">-5,9%</strong></div>
+                  </div>
+                  <div class="kp-bio-pills tabular">
+                    <span>Tidur: <b>4j 12m</b></span>
+                    <span>Deep: <b>63m</b></span>
+                    <span>REM: <b>74m</b></span>
+                    <span>HRV: <b>46 ms</b></span>
+                    <span>RHR: <b>64 bpm</b></span>
+                    <span>SpO2: <b>97%</b></span>
+                  </div>
+                </div>
+
+                <!-- Card 4: Pengeluaran & Bahan Bakar Harian -->
+                <div class="kp-card">
+                  <strong style="display:block;font-size:0.78rem;margin-bottom:6px;">Pengeluaran &amp; Bahan Bakar Harian</strong>
+                  <div class="kp-sheet-items tabular">
+                    <div><span>Pakai Bangun</span><strong>-49%</strong></div>
+                    <div><span>Beban Aktivitas</span><strong style="color:#D97706">-8%</strong></div>
+                  </div>
+                  <div class="kp-bio-pills kp-bio-pills-2 tabular" style="margin:5px 0;">
+                    <span>Z1&ndash;Z2: <b>122m</b></span>
+                    <span>Puncak Detak: <b>130 bpm</b></span>
+                  </div>
+                  <div class="kp-sheet-items tabular">
+                    <div><span>Stres Fisiologis</span><strong style="color:#DC2626">-16%</strong></div>
+                    <div><span>Bahan Bakar Nutrisi</span><strong style="color:#15803D">+6%</strong></div>
+                    <div><span>Drop Gula Darah</span><strong style="color:#DC2626">-1,2%</strong></div>
+                    <div><span>Hidrasi</span><strong style="color:#0284C7">+6%</strong></div>
+                  </div>
+                  <div class="kp-source-tags">
+                    <span><i></i>Tidur</span><span><i></i>Detak Jantung</span><span><i></i>Zona Latihan</span>
+                    <span><i></i>HRV</span><span><i></i>Oksigen Darah</span><span><i></i>Aktivitas</span>
+                    <span><i></i>Nutrisi</span><span><i></i>Hidrasi</span><span><i></i>Pola Pribadi</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -904,32 +979,137 @@
               </div>
             </div>
 
-            <!-- Kalora Circle Detail Drawer (Privacy-safe sample: Rani) -->
+            <!-- Kalora Circle Detail Drawer (Privacy-safe sample: Rani, complete real layout) -->
             <div class="kphone-sheet" data-phone-sheet="circle" hidden>
               <div class="kphone-sheet-backdrop" data-close-sheet></div>
-              <div class="kphone-sheet-panel">
+              <div class="kphone-sheet-panel kp-sheet-scroll-bg">
                 <div class="kphone-sheet-handle"></div>
                 <div class="kphone-sheet-head">
                   <div class="kp-inline-title">
-                    <b class="kp-mini-av" style="width:26px;height:26px;font-size:0.75rem;">R</b>
+                    <b class="kp-mini-av" style="width:28px;height:28px;font-size:0.78rem;">R</b>
                     <div><strong>Rani</strong><div class="kp-sub-caption">Progres harian &middot; Hari Ini</div></div>
                   </div>
                   <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
                 </div>
-                <div class="kp-checkin-btn">&#10003; Sudah Check-in Hari Ini</div>
-                <div class="kp-sheet-energy tabular" style="margin-bottom:8px;">
-                  <div><small style="display:block;color:#6B7280;font-size:0.68rem;">Kalori Harian</small><strong>780 kkal tersisa</strong></div>
-                  <span class="kp-badge-orange">49% dari target</span>
+
+                <!-- Check-in Card -->
+                <div class="kp-card">
+                  <div class="kp-checkin-status"><span>&#10003;</span> Sudah check-in hari ini</div>
+                  <div class="kp-checkin-btn" style="margin-bottom:0;">&#10003; Sudah Check-in Hari Ini</div>
                 </div>
-                <div class="kp-circle-macros tabular">
-                  <div><strong>46g</strong><small>Protein / 96g</small></div>
-                  <div><strong>92g</strong><small>Karbo / 193g</small></div>
-                  <div><strong>22g</strong><small>Lemak / 43g</small></div>
+
+                <!-- Kalori Harian Card -->
+                <div class="kp-card kp-circle-cal-card tabular">
+                  <div class="kp-circle-ring">
+                    <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                      <circle cx="40" cy="40" r="32" fill="none" stroke="#ECEEF2" stroke-width="8"/>
+                      <circle cx="40" cy="40" r="32" fill="none" stroke="#FF6D1D" stroke-width="8" stroke-linecap="round"
+                        stroke-dasharray="201" stroke-dashoffset="102" transform="rotate(-90 40 40)"/>
+                    </svg>
+                    <div class="kp-circle-ring-txt"><strong>763</strong><small>kkal</small></div>
+                  </div>
+                  <div>
+                    <div class="kp-sub-caption">Kalori Harian</div>
+                    <strong style="display:block;font-size:0.94rem;">780 kkal tersisa</strong>
+                    <div class="kp-sub-caption" style="margin-bottom:4px;">Target: 1543 kkal</div>
+                    <span class="kp-badge-orange">49% dari target</span>
+                  </div>
                 </div>
-                <div class="kp-sheet-items tabular" style="margin-top:6px;">
-                  <div><span>Hidrasi Air</span><strong style="color:#0284C7">1.250 / 1.700 ml</strong></div>
-                  <div><span>Energi Tubuh</span><strong style="color:#15803D">99% &middot; Prima</strong></div>
-                  <div><span>Puasa</span><strong>Jendela Makan &middot; 16j</strong></div>
+
+                <!-- 3 Macro Cards with Rings -->
+                <div class="kp-circle-macro-cards tabular">
+                  <div class="kp-card">
+                    <div class="kp-cm-ring" style="--cm-color:#F43F5E;--cm-pct:48"><strong>46g</strong></div>
+                    <b>Protein</b>
+                    <small>/ 96g</small>
+                  </div>
+                  <div class="kp-card">
+                    <div class="kp-cm-ring" style="--cm-color:#F59E0B;--cm-pct:48"><strong>92g</strong></div>
+                    <b>Karbohidrat</b>
+                    <small>/ 193g</small>
+                  </div>
+                  <div class="kp-card">
+                    <div class="kp-cm-ring" style="--cm-color:#3B82F6;--cm-pct:51"><strong>22g</strong></div>
+                    <b>Lemak</b>
+                    <small>/ 43g</small>
+                  </div>
+                </div>
+
+                <!-- Kalori per Waktu Makan -->
+                <div class="kp-card">
+                  <strong style="display:block;font-size:0.78rem;margin-bottom:8px;">Kalori per Waktu Makan</strong>
+                  <div class="kp-meal-time-row tabular">
+                    <div class="kp-mt-top"><span><i style="background:#F59E0B"></i>Sarapan</span><em>310 kkal &middot; 20%</em></div>
+                    <div class="kp-track"><span style="width:20%;background:#F59E0B"></span></div>
+                  </div>
+                  <div class="kp-meal-time-row tabular">
+                    <div class="kp-mt-top"><span><i style="background:#FF6D1D"></i>Makan Siang</span><em>453 kkal &middot; 29%</em></div>
+                    <div class="kp-track"><span style="width:29%;background:#FF6D1D"></span></div>
+                  </div>
+                  <div class="kp-meal-time-row tabular">
+                    <div class="kp-mt-top"><span><i style="background:#F43F5E"></i>Makan Malam</span><em>0 kkal &middot; 0%</em></div>
+                    <div class="kp-track"><span style="width:0%;background:#F43F5E"></span></div>
+                  </div>
+                  <div class="kp-meal-time-row tabular">
+                    <div class="kp-mt-top"><span><i style="background:#3B82F6"></i>Camilan</span><em>0 kkal &middot; 0%</em></div>
+                    <div class="kp-track"><span style="width:0%;background:#3B82F6"></span></div>
+                  </div>
+                </div>
+
+                <!-- Mikronutrien Utama -->
+                <div class="kp-card">
+                  <strong style="display:block;font-size:0.78rem;margin-bottom:8px;">Mikronutrien Utama</strong>
+                  <div class="kp-micro-row tabular">
+                    <div class="kp-micro-top"><span>Serat</span><em><b style="color:#15803D">12,4g</b> / 25g</em></div>
+                    <div class="kp-track"><span style="width:50%;background:#15803D"></span></div>
+                  </div>
+                  <div class="kp-micro-row tabular">
+                    <div class="kp-micro-top"><span>Gula</span><em><b style="color:#D97706">14,2g</b> / &le;39g</em></div>
+                    <div class="kp-track"><span style="width:36%;background:#F59E0B"></span></div>
+                  </div>
+                  <div class="kp-micro-row tabular" style="margin-bottom:8px;">
+                    <div class="kp-micro-top"><span>Natrium</span><em><b style="color:#0284C7">920 mg</b> / &le;2000 mg</em></div>
+                    <div class="kp-track"><span style="width:46%;background:#0284C7"></span></div>
+                  </div>
+                  <div class="kp-wide-btn" style="text-align:center;">Lihat Nutrisi Lengkap</div>
+                </div>
+
+                <!-- Hidrasi Air -->
+                <div class="kp-card kp-circle-water tabular">
+                  <div class="kp-glass-big" style="width:34px;height:44px;">
+                    <span class="kp-glass-fill" style="height:74%"></span>
+                  </div>
+                  <div>
+                    <div class="kp-sub-caption">Hidrasi Air</div>
+                    <strong style="display:block;font-size:0.9rem;">1.250 / 1.700 ml</strong>
+                    <small style="color:#0284C7;font-weight:700;font-size:0.65rem;">74% dari target harian</small>
+                  </div>
+                </div>
+
+                <!-- Energi Tubuh (Prima) -->
+                <div class="kp-card">
+                  <div class="kp-card-head-row" style="margin-bottom:6px;">
+                    <div class="kp-inline-title"><span style="color:#15803D;font-weight:900;">&#9889;</span><strong>Energi Tubuh</strong></div>
+                    <span class="kp-badge-green">Prima</span>
+                  </div>
+                  <div class="kp-circle-en-row tabular">
+                    <strong style="color:#15803D;font-size:1.3rem;font-weight:900;">99%</strong>
+                    <small>Pagi 100% &rarr; Kini 99%</small>
+                    <span class="kp-pill-soft">Beban Tenang</span>
+                  </div>
+                  <svg viewBox="0 0 260 44" width="100%" height="44" aria-hidden="true" style="margin:6px 0 2px;">
+                    <rect x="0" y="6" width="252" height="34" fill="rgba(21,128,61,0.12)"/>
+                    <line x1="0" y1="6" x2="252" y2="6" stroke="#15803D" stroke-width="2.2"/>
+                    <circle cx="252" cy="6" r="4" fill="#15803D"/>
+                  </svg>
+                  <div class="kp-weight-dates tabular"><span>16:36</span><span>17:00</span></div>
+                </div>
+
+                <!-- Puasa -->
+                <div class="kp-card">
+                  <div class="kp-inline-title" style="margin-bottom:3px;"><span style="color:#4F46E5;">&#9201;</span><small style="font-weight:700;color:#525763;">Puasa</small></div>
+                  <strong style="display:block;font-size:0.84rem;">Jendela Makan</strong>
+                  <div class="kp-sub-caption tabular">Target 16 jam &middot; 0%</div>
                 </div>
               </div>
             </div>
@@ -962,22 +1142,48 @@
 
         <div class="lp-proof-card" aria-label="Contoh nyata hasil pencatatan makanan Kalora dalam 5 detik">
           <p class="lp-proof-kicker">CONTOH NYATA 5 DETIK</p>
-          <h3>Satu foto makan siang, langsung rapi semua</h3>
-          <div class="lp-proof-grid">
-            <div class="lp-proof-col">
-              <div class="lp-proof-label">Yang kamu foto / scan</div>
-              <p class="lp-proof-item"><strong>Nasi Ayam Bakar + Lalapan</strong><span>Foto piring biasa, tanpa timbangan</span></p>
-              <p class="lp-proof-item"><strong>Es Kopi Susu &middot; 250 ml</strong><span>Input minuman atau scan barcode</span></p>
+          <h3>Satu foto piring makan, langsung terurai lengkap</h3>
+          <div class="lp-proof-grid lp-proof-real">
+            <div class="lp-proof-col lp-proof-photo-col">
+              <div class="lp-proof-label">1. Yang kamu foto di piring</div>
+              <img class="lp-proof-img" src="assets/contoh_piring_kalora.jpg" alt="Foto asli makan malam nasi putih dengan ayam suir, ikan cue, terong balado, telur ceplok dan sayur" width="800" height="476" loading="lazy" />
+              <div class="lp-proof-meal-name">Nasi putih dengan ayam suir, ikan cue, terong balado, telur ceplok dan sayur</div>
+              <div class="lp-proof-chips tabular" style="margin-top:8px;">
+                <span class="lp-chip">&#10024; Pindai AI</span>
+                <span class="lp-chip">470g</span>
+                <span class="lp-chip lp-chip-brand">6 bahan</span>
+              </div>
             </div>
             <div class="lp-proof-col lp-proof-result">
-              <div class="lp-proof-label">Hasil otomatis di Kalora</div>
-              <div class="lp-proof-chips tabular">
-                <span class="lp-chip lp-chip-brand">680 kkal</span>
-                <span class="lp-chip">Protein 38 g</span>
-                <span class="lp-chip">Serat &amp; Zat Besi</span>
-                <span class="lp-chip lp-chip-water">+250 ml Air Harian</span>
+              <div class="lp-proof-label">2. Hasil otomatis di Kalora</div>
+              <div class="lp-proof-total tabular">
+                <div><small>Total Energi</small><strong>740 <span>kkal</span></strong></div>
+                <span class="lp-proof-flame" aria-hidden="true">&#128293;</span>
               </div>
-              <p class="lp-proof-note">Porsi kurang pas? Tinggal ketuk dan geser gramasinya.</p>
+              <div class="kp-macro-stack" style="margin:10px 0 8px;" aria-hidden="true">
+                <span style="width:26%;background:#F43F5E"></span>
+                <span style="width:30%;background:#F59E0B"></span>
+                <span style="width:44%;background:#3B82F6"></span>
+              </div>
+              <div class="lp-proof-macros tabular">
+                <div class="is-p"><small>Protein</small><strong>47,0g</strong><em>26%</em></div>
+                <div class="is-c"><small>Karbo</small><strong>54,5g</strong><em>30%</em></div>
+                <div class="is-f"><small>Lemak</small><strong>35,9g</strong><em>44%</em></div>
+              </div>
+              <div class="lp-proof-micro tabular">
+                <span>Serat <b style="color:#15803D">4,0g</b></span>
+                <span>Gula <b style="color:#D97706">5,2g</b></span>
+                <span>Natrium <b style="color:#0284C7">1045 mg</b></span>
+              </div>
+              <div class="lp-proof-items tabular">
+                <div><span>Nasi Putih &middot; 150g</span><strong>195 kkal</strong></div>
+                <div><span>Ayam Suir &middot; 50g</span><strong>110 kkal</strong></div>
+                <div><span>Ikan Cue &middot; 60g</span><strong>120 kkal</strong></div>
+                <div><span>Terong Balado &middot; 70g</span><strong>90 kkal</strong></div>
+                <div><span>Telur Ceplok &middot; 100g</span><strong>180 kkal</strong></div>
+                <div><span>Tumis Sayur Sawi &middot; 40g</span><strong>45 kkal</strong></div>
+              </div>
+              <p class="lp-proof-note">Porsi kurang pas? Tinggal ketuk bahan mana saja untuk geser gramasinya.</p>
             </div>
           </div>
         </div>
