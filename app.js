@@ -56,7 +56,7 @@
     }
 
     if (versionEl && info.tagName) {
-      versionEl.textContent = info.tagName;
+      versionEl.textContent = 'Versi ' + String(info.tagName).replace(/^v/i, '');
     }
 
     if (sizeEl && typeof info.sizeBytes === 'number' && info.sizeBytes > 0) {
