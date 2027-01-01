@@ -46,15 +46,90 @@
   });
 
   // Live hydration quick-add buttons (synced across Beranda & Puasa)
-  let waterMl = 3250;
+  const WATER_TARGET = 2450;
+  let waterMl = 2400;
   const waterEls = document.querySelectorAll('[data-water-total]');
-  document.querySelectorAll('[data-water-delta]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const delta = Number(btn.getAttribute('data-water-delta') || '0');
-      waterMl = Math.max(0, Math.min(9000, waterMl + delta));
-      waterEls.forEach((el) => {
-        el.textContent = String(waterMl);
+  const waterPctEl = document.querySelector('[data-water-pct]');
+  const waterFillEl = document.querySelector('[data-water-fill]');
+  const waterBarEl = document.querySelector('[data-water-bar]');
+  const waterRemEl = document.querySelector('[data-water-rem]');
+
+  function renderWater() {
+    const pct = Math.min(100, Math.round((waterMl / WATER_TARGET) * 100));
+    waterEls.forEach((el) => { el.textContent = String(waterMl); });
+    if (waterPctEl) waterPctEl.textContent = pct + '%';
+    if (waterFillEl) waterFillEl.style.height = pct + '%';
+    if (waterBarEl) waterBarEl.style.width = pct + '%';
+    if (waterRemEl) {
+      const rem = WATER_TARGET - waterMl;
+      waterRemEl.textContent = rem > 0 ? rem + ' ml lagi menuju target' : 'Target hidrasi hari ini tercapai!';
+    }
+  }
+
+  function bindWaterButtons(root) {
+    (root || document).querySelectorAll('[data-water-delta]').forEach((btn) => {
+      if (btn.dataset.boundWater) return;
+      btn.dataset.boundWater = '1';
+      btn.addEventListener('click', () => {
+        const delta = Number(btn.getAttribute('data-water-delta') || '0');
+        waterMl = Math.max(0, Math.min(9000, waterMl + delta));
+        renderWater();
       });
+    });
+  }
+  bindWaterButtons(document);
+
+  const resetWaterBtn = document.querySelector('[data-water-reset]');
+  if (resetWaterBtn) {
+    resetWaterBtn.addEventListener('click', () => {
+      waterMl = 0;
+      renderWater();
+    });
+  }
+
+  // Interactive Cheat Day toggle in Puasa tab
+  const cheatBtn = document.querySelector('[data-toggle-cheat]');
+  if (cheatBtn) {
+    cheatBtn.addEventListener('click', () => {
+      const active = cheatBtn.classList.toggle('is-active-cheat');
+      cheatBtn.textContent = active ? 'Hari Ini Ditandai Cheat Day' : 'Jadikan Hari Ini Cheat Day';
+    });
+  }
+
+  // Interactive Water Preset selector in Profil tab (also updates Beranda quick-add buttons)
+  const presetOpts = document.querySelectorAll('[data-water-preset]');
+  const homeWaterBtns = document.querySelector('[data-home-water-btns]');
+  presetOpts.forEach((opt) => {
+    opt.addEventListener('click', () => {
+      presetOpts.forEach((o) => o.classList.toggle('is-selected', o === opt));
+      const vals = (opt.getAttribute('data-water-preset') || '').split(',').map(Number).filter(Boolean);
+      if (homeWaterBtns && vals.length === 3) {
+        homeWaterBtns.innerHTML = vals
+          .map((v) => '<button type="button" data-water-delta="' + v + '">+' + v + ' ml</button>')
+          .join('');
+        bindWaterButtons(homeWaterBtns);
+      }
+    });
+  });
+
+  // Interactive Dark / Light mode toggle inside Phone mockup
+  const phoneEl = document.querySelector('.kphone');
+  const themeBtns = document.querySelectorAll('[data-phone-theme]');
+  themeBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      themeBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+      if (phoneEl) {
+        phoneEl.classList.toggle('is-dark', btn.getAttribute('data-phone-theme') === 'dark');
+      }
+    });
+  });
+
+  // Generic segmented toggle (Bahasa)
+  document.querySelectorAll('[data-seg-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const parent = btn.parentElement;
+      if (!parent) return;
+      parent.querySelectorAll('[data-seg-toggle]').forEach((b) => b.classList.toggle('is-active', b === btn));
     });
   });
 
