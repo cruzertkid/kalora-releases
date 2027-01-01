@@ -4554,8 +4554,7 @@ button {
 /* Complete Circle, Body Energy, Meal Photo & Real 5-Second Proof Styles */
 .kp-sheet-photo {
   width: 100%;
-  height: 124px;
-  object-fit: cover;
+  height: auto;
   border-radius: 14px;
   margin-bottom: 8px;
   display: block;
@@ -4860,11 +4859,19 @@ button {
 
 .lp-proof-img {
   width: 100%;
-  height: 196px;
-  object-fit: cover;
+  height: auto;
   border-radius: 14px;
   display: block;
   margin-bottom: 10px;
+}
+
+/* Antislop-human: visible focus-visible ring on interactive controls */
+.kphone button:focus-visible,
+.lp-page a:focus-visible,
+.lp-page button:focus-visible,
+.lp-page summary:focus-visible {
+  outline: 2px solid #FF6D1D;
+  outline-offset: 2px;
 }
 
 .lp-proof-meal-name {

@@ -173,6 +173,9 @@
   document.querySelectorAll('[data-close-sheet]').forEach((btn) => {
     btn.addEventListener('click', closeAllSheets);
   });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllSheets();
+  });
 
   // Dynamic latest APK release metadata from GitHub Releases (no hardcoded versions)
   const CACHE_KEY = 'kalora_latest_release_v1';
