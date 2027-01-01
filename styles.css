@@ -4550,3 +4550,421 @@ button {
   background: rgba(255, 109, 29, 0.16);
   color: #FF6D1D;
 }
+
+/* Complete Circle, Body Energy, Meal Photo & Real 5-Second Proof Styles */
+.kp-sheet-photo {
+  width: 100%;
+  height: 124px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.kp-sheet-subhead {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #525763;
+  margin: 4px 0 5px;
+}
+
+.kp-sheet-scroll-bg {
+  background: #F4F5F7;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 86%;
+}
+
+.kphone.is-dark .kp-sheet-scroll-bg {
+  background: #141312;
+}
+
+.kp-bolt-badge {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.84rem;
+}
+
+.kp-bolt-badge.is-red {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.kp-baseline-pill {
+  display: inline-block;
+  margin: 3px 0 4px;
+  background: #E0F2FE;
+  color: #0369A1;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.kp-drop-pill {
+  display: inline-block;
+  background: #FEF2F2;
+  color: #DC2626;
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.kp-curve-box {
+  border: 1px solid #FECACA;
+  background: #FFFBFB;
+  border-radius: 10px;
+  padding: 6px 8px;
+}
+
+.kp-curve-box > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+}
+
+.kp-curve-box span {
+  background: #EEF0F3;
+  color: #525763;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+.kp-curve-box small {
+  font-size: 0.62rem;
+  color: #6B7280;
+}
+
+.kp-bio-pills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.kp-bio-pills-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.kp-bio-pills span {
+  background: #F4F5F7;
+  border-radius: 999px;
+  padding: 4px 6px;
+  text-align: center;
+  font-size: 0.58rem;
+  color: #525763;
+  white-space: nowrap;
+}
+
+.kp-bio-pills b {
+  color: #242424;
+  font-weight: 800;
+}
+
+.kp-source-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.kp-source-tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #F4F5F7;
+  border-radius: 999px;
+  padding: 3px 7px;
+  font-size: 0.58rem;
+  font-weight: 700;
+  color: #242424;
+}
+
+.kp-source-tags i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #15803D;
+}
+
+/* Circle Detail Sheet */
+.kp-checkin-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.kp-checkin-status span {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #15803D;
+  color: #FFFFFF;
+  font-size: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kp-circle-cal-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kp-circle-ring {
+  position: relative;
+  width: 66px;
+  height: 66px;
+  flex-shrink: 0;
+}
+
+.kp-circle-ring-txt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.05;
+}
+
+.kp-circle-ring-txt strong {
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.kp-circle-ring-txt small {
+  font-size: 0.56rem;
+  color: #6B7280;
+}
+
+.kp-circle-macro-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.kp-circle-macro-cards .kp-card {
+  padding: 8px 4px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.kp-cm-ring {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: conic-gradient(var(--cm-color) calc(var(--cm-pct) * 1%), #ECEEF2 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.kp-cm-ring::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+.kp-cm-ring strong {
+  position: relative;
+  z-index: 1;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.kp-circle-macro-cards b {
+  font-size: 0.64rem;
+}
+
+.kp-circle-macro-cards small {
+  font-size: 0.56rem;
+  color: #6B7280;
+}
+
+.kp-meal-time-row {
+  margin-bottom: 7px;
+}
+
+.kp-meal-time-row:last-child {
+  margin-bottom: 0;
+}
+
+.kp-mt-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  margin-bottom: 3px;
+}
+
+.kp-mt-top span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+}
+
+.kp-mt-top i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.kp-mt-top em {
+  font-style: normal;
+  color: #6B7280;
+}
+
+.kp-circle-water {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kp-circle-en-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.kp-circle-en-row small {
+  font-size: 0.66rem;
+  color: #525763;
+}
+
+/* Real 5-Second Proof Card Upgrade */
+.lp-proof-real {
+  align-items: start;
+}
+
+.lp-proof-img {
+  width: 100%;
+  height: 196px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.lp-proof-meal-name {
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--lp-ink);
+}
+
+.lp-proof-total {
+  background: #F4F5F7;
+  border-radius: 14px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lp-proof-total small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--lp-muted);
+}
+
+.lp-proof-total strong {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--lp-ink);
+}
+
+.lp-proof-total span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--lp-muted);
+}
+
+.lp-proof-flame {
+  font-size: 1.25rem;
+}
+
+.lp-proof-macros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.lp-proof-macros > div {
+  border-radius: 12px;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.lp-proof-macros .is-p { background: #FFF1F2; }
+.lp-proof-macros .is-c { background: #FFFBEB; }
+.lp-proof-macros .is-f { background: #EFF6FF; }
+
+.lp-proof-macros small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--lp-muted);
+}
+
+.lp-proof-macros strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--lp-ink);
+}
+
+.lp-proof-macros em {
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--lp-muted);
+}
+
+.lp-proof-micro {
+  display: flex;
+  justify-content: space-between;
+  background: #FAF7F3;
+  border: 1px solid var(--lp-line);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  color: var(--lp-muted);
+  margin-bottom: 8px;
+}
+
+.lp-proof-items > div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  padding: 5px 0;
+  border-bottom: 1px dashed var(--lp-line);
+}
+
+.lp-proof-items > div:last-child {
+  border-bottom: none;
+}
+
+.lp-proof-items strong {
+  color: var(--lp-ink);
+}
