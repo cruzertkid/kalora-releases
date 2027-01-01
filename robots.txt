@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cruzertkid.github.io/kalora-releases/sitemap.xml
