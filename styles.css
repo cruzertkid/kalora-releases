@@ -2246,3 +2246,144 @@ button {
     padding: 22px 20px;
   }
 }
+
+/* Phase 3: 5-second visual proof card, helper links, and security trust strip */
+.lp-proof-card {
+  background: var(--lp-card);
+  border: 1px solid var(--lp-line);
+  border-radius: 22px;
+  padding: 24px 26px;
+  margin-bottom: 20px;
+}
+
+.lp-proof-kicker {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--lp-brand-ink);
+}
+
+.lp-proof-card h3 {
+  margin: 0 0 16px;
+  font-size: 1.16rem;
+  font-weight: 800;
+  color: var(--lp-ink);
+}
+
+.lp-proof-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.lp-proof-col {
+  padding: 16px;
+  border-radius: 16px;
+  background: #FAF7F3;
+  border: 1px solid var(--lp-line);
+}
+
+.lp-proof-result {
+  background: #FFFFFF;
+}
+
+.lp-proof-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--lp-muted);
+  margin-bottom: 10px;
+}
+
+.lp-proof-item {
+  margin: 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lp-proof-item:last-child {
+  margin-bottom: 0;
+}
+
+.lp-proof-item strong {
+  font-size: 0.96rem;
+  color: var(--lp-ink);
+}
+
+.lp-proof-item span {
+  font-size: 0.85rem;
+  color: var(--lp-muted);
+}
+
+.lp-proof-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lp-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  color: var(--lp-ink);
+  font-size: 0.84rem;
+  font-weight: 700;
+  border: 1px solid var(--lp-line);
+}
+
+.lp-chip-brand {
+  background: var(--brand-tint);
+  color: var(--brand-ink);
+  border-color: rgba(255, 109, 29, 0.3);
+}
+
+.lp-chip-water {
+  background: var(--water-tint);
+  color: var(--water);
+  border-color: rgba(2, 132, 199, 0.25);
+}
+
+.lp-proof-note {
+  margin: 12px 0 0;
+  font-size: 0.84rem;
+  color: var(--lp-muted);
+}
+
+.lp-helper-links {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--lp-muted);
+}
+
+.lp-helper-links a {
+  color: var(--lp-brand-ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lp-trust-strip {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px dashed var(--lp-line);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--success);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .lp-proof-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-proof-card {
+    padding: 20px;
+  }
+}
