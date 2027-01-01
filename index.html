@@ -192,178 +192,462 @@
           <p>Tampilan terang, rapi, dan enak dilihat tiap kali kamu buka di HP.</p>
         </div>
 
-        <div class="lp-phone-wrap" aria-label="Pratinjau tampilan aplikasi Kalora">
-          <div class="phone-frame">
-            <div class="phone-notch" aria-hidden="true"></div>
-            <div class="phone-topbar">
-              <div>
-                <div class="phone-greeting">Halo, Selamat Pagi</div>
-                <div class="phone-date">Kamis, 31 Desember</div>
-              </div>
-              <img src="assets/kalora_logo.png" alt="" width="28" height="28" style="border-radius: 9px;">
+        <div class="lp-phone-wrap" aria-label="Pratinjau interaktif aplikasi Kalora">
+          <div class="kphone">
+            <div class="kphone-status" aria-hidden="true">
+              <span>20.53</span>
+              <span class="kphone-pill-cam"></span>
+              <span>5G &middot; 92%</span>
             </div>
 
-            <div class="phone-tabs" role="tablist" aria-label="Pratinjau layar Kalora">
-              <button class="phone-tab is-active" type="button" role="tab" aria-selected="true" data-phone-tab="ringkasan">Beranda</button>
-              <button class="phone-tab" type="button" role="tab" aria-selected="false" data-phone-tab="energi">Energi</button>
-              <button class="phone-tab" type="button" role="tab" aria-selected="false" data-phone-tab="circle">Circle</button>
-            </div>
+            <div class="kphone-viewport">
+              <!-- TAB 1: BERANDA -->
+              <div class="kphone-screen is-active" data-phone-panel="beranda">
+                <div class="kp-topbar">
+                  <span class="kp-wordmark">Kalora</span>
+                  <div class="kp-top-actions">
+                    <span class="kp-streak tabular">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="#FF6D1D" aria-hidden="true"><path d="M13.5 2s.5 4-2 6.5C9 11 7 12.5 7 16a5 5 0 0 0 10 0c0-2.5-1.5-4.5-1.5-4.5S16 14 14 14c0-3 2.5-6-.5-12z"/></svg>
+                      7 hr
+                    </span>
+                    <button class="kp-icon-btn" type="button" data-phone-go="profil" aria-label="Kalora Circle">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </button>
+                    <span class="kp-icon-btn" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </span>
+                    <span class="kp-avatar" aria-hidden="true">E</span>
+                  </div>
+                </div>
 
-            <!-- Tab 1: Beranda -->
-            <div class="phone-panel is-active" data-phone-panel="ringkasan">
-              <div class="mock-card">
-                <div class="ring-summary">
-                  <svg class="ring-svg" viewBox="0 0 100 100" aria-hidden="true">
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="#EFE4D8" stroke-width="10"/>
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="#FF6D1D" stroke-width="10" stroke-linecap="round"
-                      stroke-dasharray="251.2" stroke-dashoffset="72" transform="rotate(-90 50 50)"/>
-                    <text x="50" y="48" text-anchor="middle" class="ring-center-label tabular">580</text>
-                    <text x="50" y="61" text-anchor="middle" class="ring-center-sub">tersisa</text>
-                  </svg>
-                  <div class="ring-stats">
-                    <div class="ring-title">Kalori Hari Ini</div>
-                    <div class="ring-kcal tabular">1.420 <span>/ 2.000 kkal</span></div>
-                    <div class="macro-list">
-                      <div class="macro-row">
-                        <div class="macro-head"><span>Protein</span><strong class="tabular">84 / 110 g</strong></div>
-                        <div class="bar-track"><div class="bar-fill bar-protein" style="width: 76%;"></div></div>
-                      </div>
-                      <div class="macro-row">
-                        <div class="macro-head"><span>Karbo</span><strong class="tabular">162 / 225 g</strong></div>
-                        <div class="bar-track"><div class="bar-fill bar-carbs" style="width: 72%;"></div></div>
-                      </div>
-                      <div class="macro-row">
-                        <div class="macro-head"><span>Lemak</span><strong class="tabular">44 / 65 g</strong></div>
-                        <div class="bar-track"><div class="bar-fill bar-fat" style="width: 68%;"></div></div>
-                      </div>
+                <div class="kp-date-row">
+                  <span class="kp-date-text tabular">16 Des 2026</span>
+                  <span class="kp-today-pill">Hari Ini</span>
+                </div>
+
+                <div class="kp-week-strip tabular" aria-label="Kalender mingguan">
+                  <div class="kp-day"><span>Sen</span><strong>14</strong><i></i></div>
+                  <div class="kp-day"><span>Sel</span><strong>15</strong><i></i></div>
+                  <div class="kp-day is-active"><span>Rab</span><strong>16</strong><i></i></div>
+                  <div class="kp-day"><span>Kam</span><strong>17</strong><i></i></div>
+                  <div class="kp-day"><span>Jum</span><strong>18</strong><i></i></div>
+                  <div class="kp-day"><span>Sab</span><strong>19</strong><i></i></div>
+                  <div class="kp-day"><span>Min</span><strong>20</strong><i></i></div>
+                </div>
+
+                <div class="kp-circle-row">
+                  <span class="kp-circle-chip"><b class="kp-mini-av">R</b><strong>Rani</strong> 1.380 kkal</span>
+                  <span class="kp-manage-chip">Kelola</span>
+                </div>
+
+                <!-- Hero Calorie Card -->
+                <div class="kp-card kp-hero-card">
+                  <div class="kp-hero-left">
+                    <div class="kp-muted-label">Sisa Kalori</div>
+                    <div class="kp-big-kcal tabular">732 <span>kkal</span></div>
+                    <div class="kp-stat-pills tabular">
+                      <span>Target 2270</span>
+                      <span>Dimakan 1538</span>
+                      <span>Aktif +281</span>
+                    </div>
+                  </div>
+                  <div class="kp-hero-ring">
+                    <svg viewBox="0 0 100 100" aria-hidden="true">
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#ECEEF2" stroke-width="10"/>
+                      <circle cx="50" cy="50" r="40" fill="none" stroke="#FF6D1D" stroke-width="10" stroke-linecap="round"
+                        stroke-dasharray="251.2" stroke-dashoffset="80" transform="rotate(-90 50 50)"/>
+                    </svg>
+                    <div class="kp-ring-center">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="#FF6D1D" aria-hidden="true"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+                      <strong class="tabular">68%</strong>
                     </div>
                   </div>
                 </div>
+
+                <!-- 3 Macro Cards -->
+                <div class="kp-macro-grid tabular">
+                  <div class="kp-macro-card">
+                    <div class="kp-mini-ring" style="--ring-color:#F43F5E;--ring-bg:#FEF2F2;--pct:64"><span>P</span></div>
+                    <strong>100g</strong>
+                    <small>Protein</small>
+                    <em class="kp-sub-muted">Sisa 55g</em>
+                  </div>
+                  <div class="kp-macro-card">
+                    <div class="kp-mini-ring" style="--ring-color:#F59E0B;--ring-bg:#FFFBEB;--pct:64"><span>K</span></div>
+                    <strong>140g</strong>
+                    <small>Karbo</small>
+                    <em class="kp-sub-muted">Sisa 78g</em>
+                  </div>
+                  <div class="kp-macro-card">
+                    <div class="kp-mini-ring" style="--ring-color:#3B82F6;--ring-bg:#EFF6FF;--pct:100"><span>L</span></div>
+                    <strong>64g</strong>
+                    <small>Lemak</small>
+                    <em class="kp-sub-over">+9g</em>
+                  </div>
+                </div>
+
+                <!-- Mikronutrisi Card -->
+                <div class="kp-card">
+                  <div class="kp-card-head">
+                    <strong>Mikronutrisi</strong>
+                    <span class="kp-head-sub tabular">Serat 10g &middot; Gula 23g &middot; Natrium 1706mg</span>
+                  </div>
+                  <div class="kp-micro-row tabular">
+                    <div class="kp-micro-top"><span>Serat</span><em>10/28 g (Target)</em></div>
+                    <div class="kp-track"><span style="width:36%;background:#15803D"></span></div>
+                  </div>
+                  <div class="kp-micro-row tabular">
+                    <div class="kp-micro-top"><span>Gula</span><em>23/50 g (Maks)</em></div>
+                    <div class="kp-track"><span style="width:46%;background:#F59E0B"></span></div>
+                  </div>
+                  <div class="kp-micro-row tabular">
+                    <div class="kp-micro-top"><span>Natrium</span><em>1706/2000 mg (Maks)</em></div>
+                    <div class="kp-track"><span style="width:85%;background:#0284C7"></span></div>
+                  </div>
+                </div>
+
+                <!-- Interactive Hidrasi Card -->
+                <div class="kp-card">
+                  <div class="kp-hydro-top">
+                    <div class="kp-hydro-title">
+                      <span class="kp-glass-icon" aria-hidden="true"></span>
+                      <div>
+                        <strong>Hidrasi</strong>
+                        <div class="kp-hydro-val tabular"><span data-water-total>3250</span> / 2450 ml</div>
+                      </div>
+                    </div>
+                    <button class="kp-hydro-minus" type="button" data-water-delta="-250" aria-label="Kurangi 250 ml">&minus;</button>
+                  </div>
+                  <div class="kp-hydro-btns tabular">
+                    <button type="button" data-water-delta="50">+50 ml</button>
+                    <button type="button" data-water-delta="100">+100 ml</button>
+                    <button type="button" data-water-delta="250">+250 ml</button>
+                  </div>
+                </div>
+
+                <!-- Aktivitas Card -->
+                <div class="kp-card">
+                  <div class="kp-card-head-row">
+                    <strong>Aktivitas</strong>
+                    <span class="kp-chevron" aria-hidden="true">&rsaquo;</span>
+                  </div>
+                  <div class="kp-act-grid tabular">
+                    <div><strong>12.484</strong><small>Langkah</small></div>
+                    <div><strong>281 kkal</strong><small>Gerak</small></div>
+                    <div><strong>102 mnt</strong><small>Olahraga</small></div>
+                    <div><strong>12 jam</strong><small>Berdiri</small></div>
+                  </div>
+                  <div class="kp-workout-pill">Lari Luar Ruangan &middot; 59 mnt &middot; 70 kkal</div>
+                </div>
+
+                <!-- Energi Tubuh Teaser (clickable drawer) -->
+                <button class="kp-card kp-energy-teaser" type="button" data-open-sheet="energy">
+                  <span class="kp-energy-badge-pct tabular">43%</span>
+                  <span class="kp-energy-meta">
+                    <span class="kp-energy-title-row"><strong>Energi Tubuh</strong><em>Stabil</em></span>
+                    <small>Pagi 100% &middot; Isi Ulang Tidur +69%</small>
+                  </span>
+                  <span class="kp-chevron" aria-hidden="true">&rsaquo;</span>
+                </button>
+
+                <!-- Catatan Harian -->
+                <div class="kp-section-row">
+                  <strong>Catatan Harian</strong>
+                  <button class="kp-add-link" type="button" data-open-sheet="capture">+ Tambah</button>
+                </div>
+                <div class="kp-filter-pills" role="group" aria-label="Filter waktu makan">
+                  <span class="is-active">Semua (4)</span>
+                  <span>Sarapan</span>
+                  <span>Siang</span>
+                  <span>Malam</span>
+                </div>
+                <div class="kp-meal-list">
+                  <button class="kp-meal-card" type="button" data-open-sheet="meal">
+                    <span class="kp-meal-ic" aria-hidden="true">&#10024;</span>
+                    <span class="kp-meal-info">
+                      <strong>Nasi putih, ayam suir, ikan cue...</strong>
+                      <small>Malam &middot; 6 bahan &middot; 470g</small>
+                      <small>Protein 47g &middot; Karbo 55g &middot; Lemak 36g</small>
+                    </span>
+                    <span class="kp-meal-kcal tabular"><strong>740</strong><small>kkal</small></span>
+                  </button>
+                  <div class="kp-meal-card">
+                    <span class="kp-meal-ic" aria-hidden="true">&#10024;</span>
+                    <span class="kp-meal-info">
+                      <strong>Susu Segar 100% Pasteurisasi</strong>
+                      <small>Malam &middot; 250 ml &middot; +250 ml air</small>
+                      <small>Protein 8g &middot; Karbo 12g &middot; Lemak 8g</small>
+                    </span>
+                    <span class="kp-meal-kcal tabular"><strong>150</strong><small>kkal</small></span>
+                  </div>
+                  <div class="kp-meal-card">
+                    <span class="kp-meal-ic" aria-hidden="true">&#10024;</span>
+                    <span class="kp-meal-info">
+                      <strong>Nasi Merah, Tumis Ayam &amp; Sayur</strong>
+                      <small>Siang &middot; 3 bahan &middot; 305g</small>
+                      <small>Protein 23g &middot; Karbo 43g &middot; Lemak 9g</small>
+                    </span>
+                    <span class="kp-meal-kcal tabular"><strong>350</strong><small>kkal</small></span>
+                  </div>
+                  <div class="kp-meal-card">
+                    <span class="kp-meal-ic is-plain" aria-hidden="true">&#9679;</span>
+                    <span class="kp-meal-info">
+                      <strong>2 Telur Ayam Rebus</strong>
+                      <small>Camilan &middot; 100g</small>
+                      <small>Protein 13g &middot; Karbo 1g &middot; Lemak 10g</small>
+                    </span>
+                    <span class="kp-meal-kcal tabular"><strong>155</strong><small>kkal</small></span>
+                  </div>
+                </div>
               </div>
 
-              <div class="mini-stats-row">
-                <div class="mini-stat">
-                  <div class="mini-stat-label">Air Minum</div>
-                  <div class="mini-stat-val water tabular">1.850 ml</div>
-                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-water" style="width: 82%;"></div></div>
+              <!-- TAB 2: PROGRES -->
+              <div class="kphone-screen" data-phone-panel="progres">
+                <div class="kp-screen-head">
+                  <h3>Progres</h3>
+                  <p data-range-label>7 hari terakhir</p>
                 </div>
-                <div class="mini-stat">
-                  <div class="mini-stat-label">Energi Tubuh</div>
-                  <div class="mini-stat-val energy tabular">84 / 100</div>
-                  <div class="bar-track" style="margin-top: 6px;"><div class="bar-fill bar-brand" style="width: 84%;"></div></div>
+
+                <div class="kp-seg-control" role="tablist" aria-label="Rentang waktu progres">
+                  <button class="is-active" type="button" data-range="7">7 Hari</button>
+                  <button type="button" data-range="14">14 Hari</button>
+                  <button type="button" data-range="30">30 Hari</button>
+                </div>
+
+                <div class="kp-kpi-row tabular">
+                  <div class="kp-card kp-kpi">
+                    <small>Rata-rata Kalori</small>
+                    <strong data-kpi-cal>2.103</strong>
+                    <span>kkal / hari aktif</span>
+                  </div>
+                  <div class="kp-card kp-kpi">
+                    <small>Konsistensi</small>
+                    <strong data-kpi-streak>7/7 hr</strong>
+                    <span data-kpi-sub>Streak 7 hari beruntun</span>
+                  </div>
+                </div>
+
+                <div class="kp-card kp-insight-card">
+                  <div class="kp-insight-head">
+                    <span class="kp-insight-ic" aria-hidden="true">&#10024;</span>
+                    <strong>Insight AI</strong>
+                  </div>
+                  <div class="kp-insight-chips tabular">
+                    <span class="is-green">Aktif 7/7 hr</span>
+                    <span class="is-amber">2.103/1.989 kkal</span>
+                    <span class="is-green">6.485 lkh/hr</span>
+                    <span class="is-purple">6x puasa</span>
+                  </div>
+                  <div class="kp-insight-body">
+                    <strong>Evaluasi Mingguan: Kalori &amp; Protein</strong>
+                    <p>Rata-rata asupan kalorimu (2.103 kkal) sedikit melampaui target 1.989 kkal dengan protein 108g dari target 155g.</p>
+                    <ul>
+                      <li>Serat harian rata-rata 14g, masih di bawah target 28g.</li>
+                      <li>Kolesterol rata-rata masih perlu dijaga di bawah 300 mg.</li>
+                    </ul>
+                    <div class="kp-insight-tip">
+                      Ganti sebagian nasi putih dengan ikan kembung panggang atau edamame kukus untuk menaikkan protein dan serat.
+                    </div>
+                  </div>
+                  <div class="kp-insight-lock">Sudah diperbarui</div>
+                </div>
+
+                <button class="kp-card kp-energy-teaser" type="button" data-open-sheet="energy">
+                  <span class="kp-energy-badge-pct is-low tabular">34%</span>
+                  <span class="kp-energy-meta">
+                    <span class="kp-energy-title-row"><strong>Energi Tubuh</strong><em class="is-low">Menurun</em></span>
+                    <small>Pagi 96% &middot; Isi Ulang Tidur +62%</small>
+                  </span>
+                  <span class="kp-chevron" aria-hidden="true">&rsaquo;</span>
+                </button>
+
+                <div class="kp-card">
+                  <div class="kp-card-head-row" style="margin-bottom:8px;">
+                    <strong>Langkah &amp; Aktivitas</strong>
+                    <small style="color:var(--ink-muted);">7 Hari &middot; Semua Sumber</small>
+                  </div>
+                  <div class="kp-act2-grid tabular">
+                    <div><small>Langkah (7 hr)</small><strong>6.485</strong><em>rata-rata/hr</em></div>
+                    <div><small>Gerak (7 hr)</small><strong>451 kkal</strong><em>hari ini 644 kkal</em></div>
+                    <div><small>Olahraga (7 hr)</small><strong>419 mnt</strong><em>5 sesi</em></div>
+                    <div><small>Berdiri (Hari ini)</small><strong>13 j</strong><em>rata-rata 9,9 j</em></div>
+                  </div>
                 </div>
               </div>
 
-              <div class="mock-card">
-                <div class="meal-item">
-                  <div>
-                    <div class="meal-name">Oatmeal Pisang &amp; Telur</div>
-                    <div class="meal-time">07.30 &middot; Foto</div>
-                  </div>
-                  <div class="meal-kcal tabular">410 kkal</div>
+              <!-- TAB 3: PUASA -->
+              <div class="kphone-screen" data-phone-panel="puasa">
+                <div class="kp-screen-head">
+                  <h3>Puasa &amp; Air</h3>
+                  <p>Jendela makan &amp; hidrasi harianmu</p>
                 </div>
-                <div class="meal-item">
-                  <div>
-                    <div class="meal-name">Nasi Ayam Bakar</div>
-                    <div class="meal-time">12.40 &middot; Foto</div>
-                  </div>
-                  <div class="meal-kcal tabular">680 kkal</div>
+
+                <div class="kp-fast-banner">
+                  <strong>Puasa 18 jam aktif &middot; 2j 21m berjalan</strong>
+                  <span>Target selesai besok 12.00</span>
                 </div>
-                <div class="meal-item">
-                  <div>
-                    <div class="meal-name">Pocari Sweat &middot; 350 ml</div>
-                    <div class="meal-time">16.05 &middot; Barcode &middot; +350 ml air</div>
+
+                <div class="kp-card kp-fast-ring-card">
+                  <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+                    <circle cx="60" cy="60" r="48" fill="none" stroke="#ECEEF2" stroke-width="11"/>
+                    <circle cx="60" cy="60" r="48" fill="none" stroke="#6366F1" stroke-width="11" stroke-linecap="round"
+                      stroke-dasharray="301.6" stroke-dashoffset="242" transform="rotate(-90 60 60)"/>
+                    <text x="60" y="57" text-anchor="middle" style="font-size:16px;font-weight:800;fill:#242424;">2j 21m</text>
+                    <text x="60" y="73" text-anchor="middle" style="font-size:10px;font-weight:600;fill:#6B7280;">dari 18 jam</text>
+                  </svg>
+                  <div class="kp-fast-meta tabular">
+                    <div><small>Mulai</small><strong>18.00</strong></div>
+                    <div><small>Target</small><strong>12.00</strong></div>
+                    <div><small>Streak</small><strong>6 hari</strong></div>
                   </div>
-                  <div class="meal-kcal tabular">140 kkal</div>
+                </div>
+
+                <div class="kp-card">
+                  <div class="kp-hydro-top">
+                    <div class="kp-hydro-title">
+                      <span class="kp-glass-icon" aria-hidden="true"></span>
+                      <div>
+                        <strong>Hidrasi Hari Ini</strong>
+                        <div class="kp-hydro-val tabular"><span data-water-total>3250</span> / 2450 ml</div>
+                      </div>
+                    </div>
+                    <button class="kp-hydro-minus" type="button" data-water-delta="-250" aria-label="Kurangi 250 ml">&minus;</button>
+                  </div>
+                  <div class="kp-hydro-btns tabular">
+                    <button type="button" data-water-delta="50">+50 ml</button>
+                    <button type="button" data-water-delta="100">+100 ml</button>
+                    <button type="button" data-water-delta="250">+250 ml</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- TAB 4: PROFIL -->
+              <div class="kphone-screen" data-phone-panel="profil">
+                <div class="kp-screen-head">
+                  <h3>Profil</h3>
+                  <p>Akun, target &amp; preferensi Kalora</p>
+                </div>
+
+                <div class="kp-card kp-profile-head">
+                  <span class="kp-avatar kp-avatar-lg" aria-hidden="true">E</span>
+                  <div>
+                    <strong>Pengguna Kalora</strong>
+                    <small>Target turun 0,5 kg/minggu &middot; 2.270 kkal</small>
+                  </div>
+                </div>
+
+                <div class="kp-card kp-pro-card">
+                  <div>
+                    <span class="kp-pro-badge">UJI COBA PENUH</span>
+                    <strong>Sisa 24 dari 30 hari</strong>
+                    <small>Semua fitur terbuka tanpa iklan.</small>
+                  </div>
+                </div>
+
+                <div class="kp-card kp-menu-list">
+                  <div><strong>Kalora Circle</strong><span>3/3 aktif</span></div>
+                  <div><strong>Health Connect</strong><span class="is-green-txt">Terhubung</span></div>
+                  <div><strong>Cadangan Google Drive</strong><span class="is-green-txt">Aktif</span></div>
+                  <div><strong>Tema Tampilan</strong><span>Terang</span></div>
+                  <div><strong>Bantuan &amp; Masukan</strong><span>&rsaquo;</span></div>
                 </div>
               </div>
             </div>
 
-            <!-- Tab 2: Energi & Puasa -->
-            <div class="phone-panel" data-phone-panel="energi">
-              <div class="mock-card">
-                <div class="ring-title">Kesiapan Tubuh Hari Ini</div>
-                <div class="energy-head">
-                  <div class="energy-score tabular">84</div>
-                  <span class="energy-badge">Prima</span>
+            <!-- Interactive Bottom Sheet Drawer inside Phone -->
+            <div class="kphone-sheet" data-phone-sheet="meal" hidden>
+              <div class="kphone-sheet-backdrop" data-close-sheet></div>
+              <div class="kphone-sheet-panel">
+                <div class="kphone-sheet-handle"></div>
+                <div class="kphone-sheet-head">
+                  <strong>Detail Makanan</strong>
+                  <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
                 </div>
-                <svg viewBox="0 0 260 66" width="100%" height="66" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="energyFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="#FF6D1D" stop-opacity="0.24"/>
-                      <stop offset="100%" stop-color="#FF6D1D" stop-opacity="0.01"/>
-                    </linearGradient>
-                  </defs>
-                  <path d="M0,48 C30,44 50,18 90,14 C135,10 170,22 205,28 C230,32 248,26 260,24 L260,66 L0,66 Z" fill="url(#energyFill)"/>
-                  <path d="M0,48 C30,44 50,18 90,14 C135,10 170,22 205,28 C230,32 248,26 260,24" fill="none" stroke="#FF6D1D" stroke-width="3" stroke-linecap="round"/>
-                  <circle cx="205" cy="28" r="5" fill="#FF6D1D" stroke="#FFFFFF" stroke-width="2"/>
+                <div class="kp-sheet-meal-title">Nasi putih dengan ayam suir, ikan cue, terong balado, telur ceplok dan sayur</div>
+                <div class="kp-sheet-badges"><span>Pindai AI</span><span>470g</span><span>6 bahan</span></div>
+                <div class="kp-sheet-energy tabular"><span>Total Energi</span><strong>740 kkal</strong></div>
+                <div class="kp-sheet-items tabular">
+                  <div><span>Nasi Putih &middot; 150g</span><strong>195 kkal</strong></div>
+                  <div><span>Ayam Suir &middot; 50g</span><strong>110 kkal</strong></div>
+                  <div><span>Ikan Cue &middot; 60g</span><strong>120 kkal</strong></div>
+                  <div><span>Terong Balado &middot; 70g</span><strong>90 kkal</strong></div>
+                  <div><span>Telur Ceplok &middot; 100g</span><strong>180 kkal</strong></div>
+                  <div><span>Tumis Sayur Sawi &middot; 40g</span><strong>45 kkal</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kphone-sheet" data-phone-sheet="energy" hidden>
+              <div class="kphone-sheet-backdrop" data-close-sheet></div>
+              <div class="kphone-sheet-panel">
+                <div class="kphone-sheet-handle"></div>
+                <div class="kphone-sheet-head">
+                  <strong>Energi Tubuh</strong>
+                  <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
+                </div>
+                <div class="kp-energy-sheet-top tabular">
+                  <div class="kp-energy-big">34%</div>
+                  <div>
+                    <div class="kp-energy-pills"><em class="is-low">Menurun</em><span>Stres Tinggi</span></div>
+                    <small>Pagi: 96% &middot; Sisa Sebelum Tidur: 40%</small>
+                  </div>
+                </div>
+                <svg viewBox="0 0 260 72" width="100%" height="72" aria-hidden="true" style="margin:8px 0;">
+                  <path d="M0,10 L40,22 L80,28 L130,40 L190,52 L260,62 L260,72 L0,72 Z" fill="rgba(220,38,38,0.14)"/>
+                  <path d="M0,10 L40,22 L80,28 L130,40 L190,52 L260,62" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="0" cy="10" r="4" fill="#DC2626"/>
+                  <circle cx="260" cy="62" r="4" fill="#DC2626"/>
                 </svg>
-                <div class="macro-head" style="margin-top: 6px;">
-                  <span>Tidur 7 jam 40 mnt</span>
-                  <strong>Smartwatch</strong>
-                </div>
-              </div>
-
-              <div class="mock-card">
-                <div class="ring-title">Puasa 16:8</div>
-                <div class="ring-kcal tabular" style="margin-bottom: 8px;">14 jam 20 mnt <span>berjalan</span></div>
-                <div class="bar-track" style="height: 8px;"><div class="bar-fill bar-fasting" style="width: 89%;"></div></div>
-                <div class="macro-head" style="margin-top: 8px;">
-                  <span>Mulai 20.00</span>
-                  <strong>Target 12.00</strong>
-                </div>
-              </div>
-
-              <div class="mini-stats-row">
-                <div class="mini-stat">
-                  <div class="mini-stat-label">Langkah</div>
-                  <div class="mini-stat-val tabular">8.420</div>
-                </div>
-                <div class="mini-stat">
-                  <div class="mini-stat-label">Kalori Aktif</div>
-                  <div class="mini-stat-val energy tabular">390 kkal</div>
+                <div class="kp-sheet-items tabular">
+                  <div><span>Isi Ulang Tidur</span><strong style="color:#15803D">+62%</strong></div>
+                  <div><span>Bonus Tidur Dalam/REM</span><strong style="color:#6366F1">+5,0%</strong></div>
+                  <div><span>Bahan Bakar Nutrisi</span><strong style="color:#15803D">+6%</strong></div>
+                  <div><span>Hidrasi</span><strong style="color:#0284C7">+6%</strong></div>
                 </div>
               </div>
             </div>
 
-            <!-- Tab 3: Circle -->
-            <div class="phone-panel" data-phone-panel="circle">
-              <div class="mock-card">
-                <div class="ring-title" style="margin-bottom: 6px;">Kalora Circle Hari Ini</div>
-                <div class="circle-member">
-                  <div class="circle-avatar orange">R</div>
-                  <div class="circle-info">
-                    <div class="circle-name">Rani</div>
-                    <div class="circle-sub tabular">1.380 / 1.850 kkal &middot; Air 1,5 L</div>
-                  </div>
-                  <span class="circle-pill">Check-in</span>
+            <div class="kphone-sheet" data-phone-sheet="capture" hidden>
+              <div class="kphone-sheet-backdrop" data-close-sheet></div>
+              <div class="kphone-sheet-panel">
+                <div class="kphone-sheet-handle"></div>
+                <div class="kphone-sheet-head">
+                  <strong>Catat Asupan</strong>
+                  <button type="button" data-close-sheet aria-label="Tutup">&times;</button>
                 </div>
-                <div class="circle-member">
-                  <div class="circle-avatar blue">B</div>
-                  <div class="circle-info">
-                    <div class="circle-name">Bima</div>
-                    <div class="circle-sub tabular">1.620 / 2.200 kkal &middot; 7.900 langkah</div>
-                  </div>
-                  <span class="circle-pill">Aktif</span>
-                </div>
-                <div class="circle-member">
-                  <div class="circle-avatar rose">M</div>
-                  <div class="circle-info">
-                    <div class="circle-name">Mama</div>
-                    <div class="circle-sub tabular">1.150 / 1.600 kkal &middot; Puasa 12 jam</div>
-                  </div>
-                  <span class="circle-pill">Check-in</span>
+                <div class="kp-capture-grid">
+                  <button type="button" data-open-sheet="meal"><strong>Foto AI</strong><span>Piring masakan</span></button>
+                  <button type="button" data-close-sheet><strong>Scan Barcode</strong><span>Kemasan &amp; minum</span></button>
+                  <button type="button" data-close-sheet><strong>Tulis ke AI</strong><span>Kalimat bebas</span></button>
+                  <button type="button" data-close-sheet><strong>Manual</strong><span>Katalog lokal</span></button>
                 </div>
               </div>
+            </div>
 
-              <div class="mock-card">
-                <div class="meal-name" style="margin-bottom: 4px;">Privasi tetap di tangan kamu</div>
-                <div class="meal-time" style="line-height: 1.5;">
-                  Hanya info yang kamu izinkan yang dibagikan. Foto makanan dan catatan pribadimu tetap jadi milikmu sendiri.
-                </div>
-              </div>
+            <!-- EXACT Floating Bottom Dock + Separate Orange '+' FAB -->
+            <div class="kphone-dock-wrap" aria-label="Navigasi bawah aplikasi Kalora">
+              <nav class="kphone-dock" role="tablist">
+                <button class="kphone-dock-btn is-active" type="button" role="tab" aria-selected="true" data-phone-tab="beranda">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg>
+                  <span>Beranda</span>
+                </button>
+                <button class="kphone-dock-btn" type="button" role="tab" aria-selected="false" data-phone-tab="progres">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                  <span>Progres</span>
+                </button>
+                <button class="kphone-dock-btn" type="button" role="tab" aria-selected="false" data-phone-tab="puasa">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                  <span>Puasa</span>
+                </button>
+                <button class="kphone-dock-btn" type="button" role="tab" aria-selected="false" data-phone-tab="profil">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <span>Profil</span>
+                </button>
+              </nav>
+              <button class="kphone-fab" type="button" data-open-sheet="capture" aria-label="Tambah catatan makan">+</button>
             </div>
           </div>
+          <p class="lp-phone-hint">Coba geser layarnya, ketuk tab <strong>Beranda / Progres / Puasa / Profil</strong>, tombol <strong>+250 ml</strong>, atau kartu makan di atas.</p>
         </div>
 
         <div class="lp-proof-card" aria-label="Contoh nyata hasil pencatatan makanan Kalora dalam 5 detik">
