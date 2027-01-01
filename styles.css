@@ -14,7 +14,7 @@
 
   --brand: #FF6D1D;
   --brand-hover: #F25F10;
-  --brand-ink: #C94A08;
+  --brand-ink: #B84205;
   --brand-tint: #FFF4ED;
 
   --protein: #F43F5E;
@@ -1556,7 +1556,7 @@ button {
   --lp-soft: #857B73;
   --lp-brand: #FF6D1D;
   --lp-brand-hover: #F05E0F;
-  --lp-brand-ink: #C94A08;
+  --lp-brand-ink: #B84205;
   --lp-tint: #FFF0E4;
 
   background-color: var(--lp-bg);
@@ -2543,7 +2543,7 @@ button {
 
 .kp-today-pill {
   background: #FFF4ED;
-  color: #C94A08;
+  color: #B84205;
   font-size: 0.7rem;
   font-weight: 700;
   padding: 3px 9px;
@@ -3364,7 +3364,7 @@ button {
   display: inline-block;
   font-size: 0.62rem;
   font-weight: 800;
-  color: #C94A08;
+  color: #B84205;
   letter-spacing: 0.05em;
 }
 
@@ -3475,7 +3475,7 @@ button {
 
 .kp-sheet-badges span {
   background: #FFF4ED;
-  color: #C94A08;
+  color: #B84205;
   font-size: 0.66rem;
   font-weight: 700;
   padding: 3px 8px;
@@ -4281,7 +4281,7 @@ button {
 
 .kp-badge-orange {
   background: #FFF4ED;
-  color: #C94A08;
+  color: #B84205;
   font-size: 0.62rem;
   font-weight: 700;
   padding: 3px 8px;
